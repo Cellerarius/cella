@@ -1,0 +1,3133 @@
+{
+ "titolo": "Glossario comparato di CELLA",
+ "licenza": "CC0 1.0",
+ "aggiornato": "2026-12-31",
+ "sezioni": [
+  {
+   "id": "case",
+   "it": "Case e comunità",
+   "en": "Houses and communities",
+   "fr": "Maisons et communautés"
+  },
+  {
+   "id": "governo",
+   "it": "Dipendenza, beni e vicende",
+   "en": "Dependency, property and events",
+   "fr": "Dépendance, biens et événements"
+  },
+  {
+   "id": "persone",
+   "it": "Persone e uffici",
+   "en": "People and offices",
+   "fr": "Personnes et offices"
+  },
+  {
+   "id": "ordini",
+   "it": "Ordini e congregazioni",
+   "en": "Orders and congregations",
+   "fr": "Ordres et congrégations"
+  },
+  {
+   "id": "territorio",
+   "it": "Territorio",
+   "en": "Territory",
+   "fr": "Territoire"
+  },
+  {
+   "id": "documenti",
+   "it": "Documenti",
+   "en": "Documents",
+   "fr": "Documents"
+  }
+ ],
+ "termini": [
+  {
+   "id": "abbazia",
+   "sezione": "case",
+   "it": "abbazia",
+   "en": "abbey",
+   "fr": "abbaye",
+   "cottineau": "",
+   "cerca": "abbayes?",
+   "wikidata": "Q160742",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q160742"
+    },
+    {
+     "t": "Wikipedia (it), Abbazia",
+     "u": "https://it.wikipedia.org/wiki/Abbazia"
+    },
+    {
+     "t": "Wikipedia (en), Abbey",
+     "u": "https://en.wikipedia.org/wiki/Abbey"
+    },
+    {
+     "t": "Wikipedia (fr), Abbaye",
+     "u": "https://fr.wikipedia.org/wiki/Abbaye"
+    }
+   ],
+   "def": {
+    "it": "Monastero di monaci o di monache governato da un abate o da una badessa.",
+    "en": "Monastery of monks or nuns governed by an abbot or an abbess.",
+    "fr": "Monastère de moines ou de moniales gouverné par un abbé ou une abbesse."
+   }
+  },
+  {
+   "id": "priorato",
+   "sezione": "case",
+   "it": "priorato",
+   "en": "priory",
+   "fr": "prieuré",
+   "cottineau": "",
+   "cerca": "prieurés?",
+   "wikidata": "Q2750108",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q2750108"
+    },
+    {
+     "t": "Wikipedia (it), Priorato",
+     "u": "https://it.wikipedia.org/wiki/Priorato"
+    },
+    {
+     "t": "Wikipedia (en), Priory",
+     "u": "https://en.wikipedia.org/wiki/Priory"
+    },
+    {
+     "t": "Wikipedia (fr), Prieuré",
+     "u": "https://fr.wikipedia.org/wiki/Prieur%C3%A9"
+    },
+    {
+     "t": "TLFi, prieuré",
+     "u": "https://www.cnrtl.fr/definition/prieur%C3%A9"
+    },
+    {
+     "t": "Catholic Encyclopedia, Priory",
+     "u": "https://www.newadvent.org/cathen/12428b.htm"
+    }
+   ],
+   "def": {
+    "it": "Casa religiosa governata da un priore o da una priora: può essere autonoma o dipendere da un’abbazia.",
+    "en": "Religious house governed by a prior or prioress; it may be autonomous or depend on an abbey.",
+    "fr": "Maison religieuse gouvernée par un prieur ou une prieure ; elle peut être autonome ou dépendre d’une abbaye."
+   }
+  },
+  {
+   "id": "priorato-conventuale",
+   "sezione": "case",
+   "it": "priorato conventuale",
+   "en": "conventual priory",
+   "fr": "prieuré conventuel",
+   "cottineau": "",
+   "cerca": "prieurés? conventuels?",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Catholic Encyclopedia, Priory",
+     "u": "https://www.newadvent.org/cathen/12428b.htm"
+    },
+    {
+     "t": "Wikipedia (it), Priorato",
+     "u": "https://it.wikipedia.org/wiki/Priorato"
+    },
+    {
+     "t": "Wikipedia (fr), Prieuré",
+     "u": "https://fr.wikipedia.org/wiki/Prieur%C3%A9"
+    }
+   ],
+   "def": {
+    "it": "Priorato con una propria comunità. Nell’uso canonico, casa autonoma che non ha un abate.",
+    "en": "Priory with its own community. In canonical usage, an autonomous house that has no abbot.",
+    "fr": "Prieuré doté de sa propre communauté. Dans l’usage canonique, maison autonome qui n’a pas d’abbé."
+   },
+   "nota": {
+    "it": "Le fonti francesi usano il termine anche per priorati grandi ma dipendenti: «conventuel» da solo non prova l’autonomia.",
+    "en": "French sources also use the term for large but dependent priories: “conventuel” alone does not prove autonomy.",
+    "fr": "Les sources françaises emploient aussi ce terme pour de grands prieurés dépendants : « conventuel » seul ne prouve pas l’autonomie."
+   }
+  },
+  {
+   "id": "priorato-semplice",
+   "sezione": "case",
+   "it": "priorato semplice",
+   "en": "simple priory",
+   "fr": "prieuré simple",
+   "cottineau": "",
+   "cerca": "prieurés? simples?",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Catholic Encyclopedia, Priory",
+     "u": "https://www.newadvent.org/cathen/12428b.htm"
+    },
+    {
+     "t": "Wikipedia (it), Priorato",
+     "u": "https://it.wikipedia.org/wiki/Priorato"
+    },
+    {
+     "t": "Dictionnaire de l’Académie, 1718, prieuré",
+     "u": "https://dictionnaire-academie.fr/article/A2P1481"
+    }
+   ],
+   "def": {
+    "it": "Priorato che dipende da un’abbazia, detto anche obbedienziario. Nel francese del Settecento, priorato dove non ci sono religiosi.",
+    "en": "Priory that depends on an abbey, also called obedientiary. In eighteenth-century French, a priory with no religious in residence.",
+    "fr": "Prieuré qui dépend d’une abbaye. Dans le français du XVIIIe siècle, prieuré où il n’y a pas de religieux."
+   },
+   "nota": {
+    "it": "I due sensi non coincidono: quale valga va deciso voce per voce.",
+    "en": "The two senses differ: which one applies must be judged entry by entry.",
+    "fr": "Les deux sens ne coïncident pas : il faut trancher au cas par cas."
+   }
+  },
+  {
+   "id": "priorato-cura",
+   "sezione": "case",
+   "it": "priorato-cura",
+   "en": "priory with cure of souls",
+   "fr": "prieuré-cure",
+   "cottineau": "",
+   "cerca": "prieurés?-cures?",
+   "wikidata": "",
+   "incerti": [
+    "it",
+    "en"
+   ],
+   "fonti": [
+    {
+     "t": "Wikipedia (fr), Prieuré",
+     "u": "https://fr.wikipedia.org/wiki/Prieur%C3%A9"
+    },
+    {
+     "t": "Dictionnaire de l’Académie, 1718, prieuré",
+     "u": "https://dictionnaire-academie.fr/article/A2P1481"
+    }
+   ],
+   "def": {
+    "it": "Priorato a cui è unita una parrocchia, spesso servita da canonici regolari.",
+    "en": "Priory with a parish attached to it, often served by canons regular.",
+    "fr": "Prieuré auquel est attachée une paroisse, souvent desservie par des chanoines réguliers."
+   },
+   "nota": {
+    "it": "Non ho trovato un equivalente consolidato né in italiano né in inglese: «priorato-cura» è un calco, quella inglese è una perifrasi.",
+    "en": "No established equivalent was found in Italian or English: “priorato-cura” is a calque, the English is a paraphrase.",
+    "fr": "Aucun équivalent établi n’a été trouvé en italien ni en anglais : « priorato-cura » est un calque, l’anglais une périphrase."
+   }
+  },
+  {
+   "id": "monastero",
+   "sezione": "case",
+   "it": "monastero",
+   "en": "monastery",
+   "fr": "monastère",
+   "cottineau": "",
+   "cerca": "monastères?",
+   "wikidata": "Q44613",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q44613"
+    },
+    {
+     "t": "Wikipedia (it), Monastero",
+     "u": "https://it.wikipedia.org/wiki/Monastero"
+    },
+    {
+     "t": "Wikipedia (en), Monastery",
+     "u": "https://en.wikipedia.org/wiki/Monastery"
+    },
+    {
+     "t": "Wikipedia (fr), Monastère",
+     "u": "https://fr.wikipedia.org/wiki/Monast%C3%A8re"
+    }
+   ],
+   "def": {
+    "it": "Casa dove vive una comunità di monaci o di monache.",
+    "en": "House where a community of monks or nuns lives.",
+    "fr": "Maison où vit une communauté de moines ou de moniales."
+   },
+   "nota": {
+    "it": "Quando il Cottineau scrive solo «monastère», il rango della casa (abbazia o priorato) non è detto.",
+    "en": "When Cottineau writes only “monastère”, the rank of the house (abbey or priory) is not stated.",
+    "fr": "Quand Cottineau écrit seulement « monastère », le rang de la maison (abbaye ou prieuré) n’est pas précisé."
+   }
+  },
+  {
+   "id": "monastero-doppio",
+   "sezione": "case",
+   "it": "monastero doppio",
+   "en": "double monastery",
+   "fr": "monastère double",
+   "cottineau": "",
+   "cerca": "monastères? doubles?",
+   "wikidata": "Q1243067",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1243067"
+    },
+    {
+     "t": "Wikipedia (it), Monastero doppio",
+     "u": "https://it.wikipedia.org/wiki/Monastero_doppio"
+    },
+    {
+     "t": "Wikipedia (en), Double monastery",
+     "u": "https://en.wikipedia.org/wiki/Double_monastery"
+    },
+    {
+     "t": "Wikipedia (fr), Monastère double",
+     "u": "https://fr.wikipedia.org/wiki/Monast%C3%A8re_double"
+    }
+   ],
+   "def": {
+    "it": "Monastero con una comunità maschile e una femminile, in spazi separati, sotto un solo superiore.",
+    "en": "Monastery with a community of men and one of women, in separate quarters, under a single superior.",
+    "fr": "Monastère réunissant une communauté d’hommes et une de femmes, dans des clôtures séparées, sous un même supérieur."
+   }
+  },
+  {
+   "id": "convento",
+   "sezione": "case",
+   "it": "convento",
+   "en": "convent; friary",
+   "fr": "couvent",
+   "cottineau": "",
+   "cerca": "couvents?",
+   "wikidata": "Q1128397",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1128397"
+    },
+    {
+     "t": "Wikipedia (it), Convento",
+     "u": "https://it.wikipedia.org/wiki/Convento"
+    },
+    {
+     "t": "Wikipedia (en), Convent",
+     "u": "https://en.wikipedia.org/wiki/Convent"
+    },
+    {
+     "t": "Wikipedia (fr), Couvent",
+     "u": "https://fr.wikipedia.org/wiki/Couvent"
+    }
+   ],
+   "def": {
+    "it": "Casa di una comunità religiosa, in particolare degli ordini mendicanti.",
+    "en": "House of a religious community, in particular of the mendicant orders.",
+    "fr": "Maison d’une communauté religieuse, en particulier des ordres mendiants."
+   },
+   "nota": {
+    "it": "Nell’inglese corrente «convent» fa pensare a una casa femminile; per i frati si usa «friary».",
+    "en": "In everyday English “convent” suggests a house of women; for friars the word is “friary”.",
+    "fr": "Dans l’anglais courant, « convent » évoque une maison de femmes ; pour les frères on dit « friary »."
+   }
+  },
+  {
+   "id": "certosa",
+   "sezione": "case",
+   "it": "certosa",
+   "en": "charterhouse",
+   "fr": "chartreuse",
+   "cottineau": "",
+   "cerca": "chartreuses?",
+   "wikidata": "Q15823129",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q15823129"
+    },
+    {
+     "t": "Wikipedia (it), Certosa",
+     "u": "https://it.wikipedia.org/wiki/Certosa"
+    },
+    {
+     "t": "Wikipedia (en), Charterhouse (monastery)",
+     "u": "https://en.wikipedia.org/wiki/Charterhouse_(monastery)"
+    },
+    {
+     "t": "Wikipedia (fr), Chartreuse (monastère)",
+     "u": "https://fr.wikipedia.org/wiki/Chartreuse_(monast%C3%A8re)"
+    }
+   ],
+   "def": {
+    "it": "Monastero di certosini o di certosine.",
+    "en": "Monastery of Carthusian monks or nuns.",
+    "fr": "Monastère de chartreux ou de moniales chartreuses."
+   }
+  },
+  {
+   "id": "cella",
+   "sezione": "case",
+   "it": "cella",
+   "en": "cell",
+   "fr": "celle",
+   "cottineau": "",
+   "cerca": "(?-i:celles?) d(?:e|es|u|')",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "TLFi, celle",
+     "u": "https://www.cnrtl.fr/definition/celle"
+    },
+    {
+     "t": "Treccani, cella",
+     "u": "https://www.treccani.it/vocabolario/cella1/"
+    }
+   ],
+   "def": {
+    "it": "Piccola casa dipendente da un’abbazia o da un priorato, con uno o pochi monaci.",
+    "en": "Small house dependent on an abbey or priory, with one or a few monks.",
+    "fr": "Petite maison dépendant d’une abbaye ou d’un prieuré, avec un ou quelques moines."
+   },
+   "nota": {
+    "it": "Da non confondere con la cella del singolo monaco. «Celle» compare anche in molti nomi di luogo.",
+    "en": "Not to be confused with a monk’s individual cell. “Celle” also occurs in many place names.",
+    "fr": "À ne pas confondre avec la cellule du moine. « Celle » figure aussi dans de nombreux noms de lieux."
+   }
+  },
+  {
+   "id": "grangia",
+   "sezione": "case",
+   "it": "grangia",
+   "en": "grange",
+   "fr": "grange",
+   "cottineau": "",
+   "cerca": "granges?",
+   "wikidata": "Q1098590",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1098590"
+    },
+    {
+     "t": "Wikipedia (it), Grangia",
+     "u": "https://it.wikipedia.org/wiki/Grangia"
+    },
+    {
+     "t": "Wikipedia (en), Monastic grange",
+     "u": "https://en.wikipedia.org/wiki/Monastic_grange"
+    },
+    {
+     "t": "Wikipedia (fr), Grange monastique",
+     "u": "https://fr.wikipedia.org/wiki/Grange_monastique"
+    }
+   ],
+   "def": {
+    "it": "Azienda agricola di un monastero, spesso cistercense, gestita dai religiosi lontano dalla casa.",
+    "en": "Farm of a monastery, often Cistercian, run by the religious away from the house itself.",
+    "fr": "Domaine agricole d’un monastère, souvent cistercien, exploité par les religieux à distance de la maison."
+   }
+  },
+  {
+   "id": "collegiata",
+   "sezione": "case",
+   "it": "collegiata",
+   "en": "collegiate church",
+   "fr": "collégiale",
+   "cottineau": "",
+   "cerca": "collégiales?",
+   "wikidata": "Q1509716",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1509716"
+    },
+    {
+     "t": "Wikipedia (it), Collegiata",
+     "u": "https://it.wikipedia.org/wiki/Collegiata"
+    },
+    {
+     "t": "Wikipedia (en), Collegiate church",
+     "u": "https://en.wikipedia.org/wiki/Collegiate_church"
+    },
+    {
+     "t": "Wikipedia (fr), Collégiale",
+     "u": "https://fr.wikipedia.org/wiki/Coll%C3%A9giale"
+    }
+   ],
+   "def": {
+    "it": "Chiesa, diversa dalla cattedrale, servita da un capitolo di canonici.",
+    "en": "Church, other than a cathedral, served by a chapter of canons.",
+    "fr": "Église, autre que la cathédrale, desservie par un chapitre de chanoines."
+   }
+  },
+  {
+   "id": "capitolo",
+   "sezione": "case",
+   "it": "capitolo",
+   "en": "chapter",
+   "fr": "chapitre",
+   "cottineau": "",
+   "cerca": "chapitres?",
+   "wikidata": "Q3184737",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q3184737"
+    },
+    {
+     "t": "Wikipedia (en), Cathedral chapter",
+     "u": "https://en.wikipedia.org/wiki/Cathedral_chapter"
+    },
+    {
+     "t": "Wikipedia (fr), Chapitre de chanoines",
+     "u": "https://fr.wikipedia.org/wiki/Chapitre_de_chanoines"
+    }
+   ],
+   "def": {
+    "it": "Collegio dei canonici di una cattedrale o di una collegiata.",
+    "en": "College of canons of a cathedral or collegiate church.",
+    "fr": "Collège des chanoines d’une cathédrale ou d’une collégiale."
+   },
+   "nota": {
+    "it": "«Capitolo» indica anche la riunione dei religiosi di una casa o, come capitolo generale, quella di un ordine.",
+    "en": "“Chapter” also means the assembly of the religious of a house or, as general chapter, of an order.",
+    "fr": "« Chapitre » désigne aussi l’assemblée des religieux d’une maison ou, comme chapitre général, d’un ordre."
+   }
+  },
+  {
+   "id": "prepositura",
+   "sezione": "case",
+   "it": "prepositura",
+   "en": "provostry",
+   "fr": "prévôté",
+   "cottineau": "",
+   "cerca": "prévôtés?",
+   "wikidata": "Q3402326",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q3402326"
+    },
+    {
+     "t": "Wikipedia (it), Prepositura",
+     "u": "https://it.wikipedia.org/wiki/Prepositura"
+    },
+    {
+     "t": "Treccani, prepositura",
+     "u": "https://www.treccani.it/vocabolario/prepositura/"
+    },
+    {
+     "t": "TLFi, prévôté",
+     "u": "https://www.cnrtl.fr/definition/pr%C3%A9v%C3%B4t%C3%A9"
+    },
+    {
+     "t": "Wikipedia (en), Provost (religion)",
+     "u": "https://en.wikipedia.org/wiki/Provost_(religion)"
+    }
+   ],
+   "def": {
+    "it": "Ufficio, beneficio o casa retti da un preposito o prevosto.",
+    "en": "Office, benefice or house headed by a provost.",
+    "fr": "Office, bénéfice ou maison à la tête desquels se trouve un prévôt."
+   },
+   "nota": {
+    "it": "In francese «prévôté» è anche una circoscrizione giudiziaria laica.",
+    "en": "In French “prévôté” is also a secular judicial district.",
+    "fr": "En français, « prévôté » désigne aussi une circonscription judiciaire laïque."
+   }
+  },
+  {
+   "id": "eremo",
+   "sezione": "case",
+   "it": "eremo",
+   "en": "hermitage",
+   "fr": "ermitage",
+   "cottineau": "",
+   "cerca": "ermitages?",
+   "wikidata": "Q513550",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q513550"
+    },
+    {
+     "t": "Wikipedia (it), Eremo",
+     "u": "https://it.wikipedia.org/wiki/Eremo"
+    },
+    {
+     "t": "Wikipedia (en), Hermitage (religious retreat)",
+     "u": "https://en.wikipedia.org/wiki/Hermitage_(religious_retreat)"
+    },
+    {
+     "t": "Wikipedia (fr), Ermitage (religion)",
+     "u": "https://fr.wikipedia.org/wiki/Ermitage_(religion)"
+    }
+   ],
+   "def": {
+    "it": "Luogo isolato dove vivono uno o più eremiti.",
+    "en": "Secluded place where one or more hermits live.",
+    "fr": "Lieu isolé où vivent un ou plusieurs ermites."
+   }
+  },
+  {
+   "id": "abbazia-nullius",
+   "sezione": "case",
+   "it": "abbazia territoriale",
+   "en": "territorial abbey",
+   "fr": "abbaye territoriale",
+   "cottineau": "abbaye nullius",
+   "cerca": "nullius",
+   "wikidata": "Q1778235",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1778235"
+    },
+    {
+     "t": "Wikipedia (it), Abbazia territoriale",
+     "u": "https://it.wikipedia.org/wiki/Abbazia_territoriale"
+    },
+    {
+     "t": "Wikipedia (en), Territorial abbey",
+     "u": "https://en.wikipedia.org/wiki/Territorial_abbey"
+    },
+    {
+     "t": "Wikipedia (fr), Abbaye territoriale",
+     "u": "https://fr.wikipedia.org/wiki/Abbaye_territoriale"
+    }
+   ],
+   "def": {
+    "it": "Abbazia il cui abate governa un proprio territorio fuori dalle diocesi. In passato era detta «nullius (dioecesis)», cioè di nessuna diocesi.",
+    "en": "Abbey whose abbot governs a territory of its own outside any diocese. Formerly called “nullius (dioecesis)”, of no diocese.",
+    "fr": "Abbaye dont l’abbé gouverne un territoire propre hors de tout diocèse. Autrefois dite « nullius (dioecesis) », d’aucun diocèse."
+   }
+  },
+  {
+   "id": "dipendenza",
+   "sezione": "governo",
+   "it": "dipendenza",
+   "en": "dependency",
+   "fr": "dépendance",
+   "cottineau": "dépendant de, dép.",
+   "cerca": "dépendant|dépendances?",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikipedia (en), Dependency (religion)",
+     "u": "https://en.wikipedia.org/wiki/Dependency_(religion)"
+    },
+    {
+     "t": "Catholic Encyclopedia, Priory",
+     "u": "https://www.newadvent.org/cathen/12428b.htm"
+    }
+   ],
+   "def": {
+    "it": "Casa soggetta a un’altra, che ne nomina il superiore o ne controlla i beni.",
+    "en": "House subject to another, which appoints its superior or controls its property.",
+    "fr": "Maison soumise à une autre, qui en nomme le supérieur ou en contrôle les biens."
+   }
+  },
+  {
+   "id": "filiazione",
+   "sezione": "governo",
+   "it": "filiazione",
+   "en": "filiation",
+   "fr": "filiation",
+   "cottineau": "fil.",
+   "cerca": "filiation|fil\\.",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "TLFi, filiation",
+     "u": "https://www.cnrtl.fr/definition/filiation"
+    },
+    {
+     "t": "Treccani, filiazione",
+     "u": "https://www.treccani.it/vocabolario/filiazione/"
+    },
+    {
+     "t": "Cistercians in Yorkshire, daughter-house",
+     "u": "https://cistercians.shef.ac.uk/glossary/daughter-house.php"
+    }
+   ],
+   "def": {
+    "it": "Legame tra un’abbazia e quella che l’ha fondata. Ricorre soprattutto nelle voci di cistercensi e premostratensi.",
+    "en": "Link between an abbey and the one that founded it. Found mainly in the Cistercian and Premonstratensian entries.",
+    "fr": "Lien entre une abbaye et celle qui l’a fondée. Se rencontre surtout dans les notices de cisterciens et de prémontrés."
+   },
+   "nota": {
+    "it": "In inglese si dice più spesso «daughter house of…». L’abbreviazione «fil.» del Cottineau è sciolta così in CELLA.",
+    "en": "English more often says “daughter house of…”. CELLA expands Cottineau’s abbreviation “fil.” in this way.",
+    "fr": "L’anglais dit plus souvent « daughter house of… ». CELLA développe ainsi l’abréviation « fil. » de Cottineau."
+   }
+  },
+  {
+   "id": "casa-madre",
+   "sezione": "governo",
+   "it": "casa madre",
+   "en": "mother house",
+   "fr": "maison mère",
+   "cottineau": "",
+   "cerca": "maisons?[ -]mères?|abbayes?[ -]mères?",
+   "wikidata": "Q941784",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q941784"
+    },
+    {
+     "t": "Wikipedia (en), Mother house",
+     "u": "https://en.wikipedia.org/wiki/Mother_house"
+    },
+    {
+     "t": "Cistercians in Yorkshire, daughter-house",
+     "u": "https://cistercians.shef.ac.uk/glossary/daughter-house.php"
+    }
+   ],
+   "def": {
+    "it": "Casa che ne ha fondate altre, dette «figlie», o da cui altre dipendono.",
+    "en": "House that has founded others, called daughter houses, or on which others depend.",
+    "fr": "Maison qui en a fondé d’autres, dites « filles », ou dont d’autres dépendent."
+   }
+  },
+  {
+   "id": "colonizzare",
+   "sezione": "governo",
+   "it": "popolare con monaci di un’altra casa",
+   "en": "to colonise; to settle with monks from another house",
+   "fr": "coloniser",
+   "cottineau": "colonisé par",
+   "cerca": "colonisée?s?|coloniser",
+   "wikidata": "",
+   "incerti": [
+    "it",
+    "en"
+   ],
+   "fonti": [
+    {
+     "t": "Cistercians in Yorkshire, daughter-house",
+     "u": "https://cistercians.shef.ac.uk/glossary/daughter-house.php"
+    }
+   ],
+   "def": {
+    "it": "Detto di una casa nuova che riceve i primi monaci da un’abbazia già esistente.",
+    "en": "Said of a new house that receives its first monks from an existing abbey.",
+    "fr": "Se dit d’une maison nouvelle qui reçoit ses premiers moines d’une abbaye existante."
+   },
+   "nota": {
+    "it": "Significato ricavato dall’uso nelle voci. In italiano «colonizzata da» si capisce, ma è un calco.",
+    "en": "Meaning inferred from usage in the entries. The English rendering is a proposal.",
+    "fr": "Sens déduit de l’emploi dans les notices. Les équivalents italien et anglais sont des propositions."
+   }
+  },
+  {
+   "id": "unione",
+   "sezione": "governo",
+   "it": "unione; unito a",
+   "en": "union; united to",
+   "fr": "union; uni à",
+   "cottineau": "uni à, unie à",
+   "cerca": "unie?s?|union",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Catholic Encyclopedia, Benefice",
+     "u": "https://www.newadvent.org/cathen/02473c.htm"
+    }
+   ],
+   "def": {
+    "it": "Atto con cui una casa o un beneficio, con le sue rendite, passa a un’altra casa, a una mensa, a un collegio o a un seminario.",
+    "en": "Act by which a house or benefice, with its income, passes to another house, a mensa, a college or a seminary.",
+    "fr": "Acte par lequel une maison ou un bénéfice, avec ses revenus, passe à une autre maison, à une mense, à un collège ou à un séminaire."
+   }
+  },
+  {
+   "id": "beneficio",
+   "sezione": "governo",
+   "it": "beneficio ecclesiastico",
+   "en": "benefice",
+   "fr": "bénéfice ecclésiastique",
+   "cottineau": "",
+   "cerca": "bénéfices?",
+   "wikidata": "Q274410",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q274410"
+    },
+    {
+     "t": "Wikipedia (it), Beneficio ecclesiastico",
+     "u": "https://it.wikipedia.org/wiki/Beneficio_ecclesiastico"
+    },
+    {
+     "t": "Wikipedia (en), Benefice",
+     "u": "https://en.wikipedia.org/wiki/Benefice"
+    },
+    {
+     "t": "Wikipedia (fr), Bénéfice ecclésiastique",
+     "u": "https://fr.wikipedia.org/wiki/B%C3%A9n%C3%A9fice_eccl%C3%A9siastique"
+    },
+    {
+     "t": "Catholic Encyclopedia, Benefice",
+     "u": "https://www.newadvent.org/cathen/02473c.htm"
+    }
+   ],
+   "def": {
+    "it": "Ufficio della Chiesa con le rendite stabili che servono a mantenere chi lo tiene.",
+    "en": "Church office together with the permanent income that supports its holder.",
+    "fr": "Charge d’Église avec les revenus stables qui servent à entretenir son titulaire."
+   }
+  },
+  {
+   "id": "mensa",
+   "sezione": "governo",
+   "it": "mensa",
+   "en": "mensa",
+   "fr": "mense",
+   "cottineau": "",
+   "cerca": "menses?",
+   "wikidata": "Q3306043",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q3306043"
+    },
+    {
+     "t": "Wikipedia (en), Mense",
+     "u": "https://en.wikipedia.org/wiki/Mense"
+    },
+    {
+     "t": "Wikipedia (fr), Mense",
+     "u": "https://fr.wikipedia.org/wiki/Mense"
+    },
+    {
+     "t": "Catholic Encyclopedia, Mensa",
+     "u": "https://www.newadvent.org/cathen/10194a.htm"
+    },
+    {
+     "t": "TLFi, mense",
+     "u": "https://www.cnrtl.fr/definition/mense"
+    }
+   ],
+   "def": {
+    "it": "Parte dei beni di una chiesa o di un monastero riservata a mantenere una persona o una comunità.",
+    "en": "Share of the property of a church or monastery set aside to support a person or a community.",
+    "fr": "Part des biens d’une église ou d’un monastère réservée à l’entretien d’une personne ou d’une communauté."
+   },
+   "nota": {
+    "it": "In inglese esiste anche «mense».",
+    "en": "English also has the form “mense”.",
+    "fr": "L’anglais connaît aussi la forme « mense »."
+   }
+  },
+  {
+   "id": "mensa-abbaziale",
+   "sezione": "governo",
+   "it": "mensa abbaziale",
+   "en": "abbatial mensa",
+   "fr": "mense abbatiale",
+   "cottineau": "",
+   "cerca": "mense abbatiale",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Catholic Encyclopedia, Mensa",
+     "u": "https://www.newadvent.org/cathen/10194a.htm"
+    },
+    {
+     "t": "TLFi, mense",
+     "u": "https://www.cnrtl.fr/definition/mense"
+    }
+   ],
+   "def": {
+    "it": "Parte dei beni riservata all’abate.",
+    "en": "Share of the property reserved for the abbot.",
+    "fr": "Part des biens réservée à l’abbé."
+   }
+  },
+  {
+   "id": "mensa-conventuale",
+   "sezione": "governo",
+   "it": "mensa conventuale",
+   "en": "conventual mensa",
+   "fr": "mense conventuelle",
+   "cottineau": "",
+   "cerca": "mense conventuelle",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Catholic Encyclopedia, Mensa",
+     "u": "https://www.newadvent.org/cathen/10194a.htm"
+    },
+    {
+     "t": "TLFi, mense",
+     "u": "https://www.cnrtl.fr/definition/mense"
+    }
+   ],
+   "def": {
+    "it": "Parte dei beni riservata alla comunità dei religiosi.",
+    "en": "Share of the property reserved for the community.",
+    "fr": "Part des biens réservée à la communauté des religieux."
+   }
+  },
+  {
+   "id": "commenda",
+   "sezione": "governo",
+   "it": "commenda",
+   "en": "commendam (in commendam)",
+   "fr": "commende",
+   "cottineau": "en commende",
+   "cerca": "commende",
+   "wikidata": "Q1149783",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1149783"
+    },
+    {
+     "t": "Wikipedia (it), In commendam",
+     "u": "https://it.wikipedia.org/wiki/In_commendam"
+    },
+    {
+     "t": "Wikipedia (en), In commendam",
+     "u": "https://en.wikipedia.org/wiki/In_commendam"
+    },
+    {
+     "t": "Wikipedia (fr), Régime de la commende",
+     "u": "https://fr.wikipedia.org/wiki/R%C3%A9gime_de_la_commende"
+    },
+    {
+     "t": "Treccani, commenda",
+     "u": "https://www.treccani.it/vocabolario/commenda/"
+    }
+   ],
+   "def": {
+    "it": "Affidamento di un’abbazia o di un priorato a chi ne percepisce le rendite senza esserne il superiore regolare.",
+    "en": "Grant of an abbey or priory to someone who draws its income without being its regular superior.",
+    "fr": "Attribution d’une abbaye ou d’un prieuré à quelqu’un qui en perçoit les revenus sans en être le supérieur régulier."
+   },
+   "nota": {
+    "it": "Negli ordini cavallereschi «commenda» è un’altra cosa: in francese «commanderie», in inglese «commandery».",
+    "en": "In the military orders Italian “commenda” means something else: “commandery”, French “commanderie”.",
+    "fr": "Dans les ordres militaires, l’italien « commenda » a un autre sens : « commanderie », en anglais « commandery »."
+   }
+  },
+  {
+   "id": "commendatario",
+   "sezione": "governo",
+   "it": "abate (o priore) commendatario",
+   "en": "commendatory abbot (or prior)",
+   "fr": "abbé (ou prieur) commendataire",
+   "cottineau": "",
+   "cerca": "commendataires?",
+   "wikidata": "Q1966775",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1966775"
+    },
+    {
+     "t": "Wikipedia (en), Commendatory abbot",
+     "u": "https://en.wikipedia.org/wiki/Commendatory_abbot"
+    }
+   ],
+   "def": {
+    "it": "Chi tiene un’abbazia o un priorato in commenda: spesso un prelato o un laico estraneo alla comunità.",
+    "en": "Holder of an abbey or priory in commendam, often a prelate or layman from outside the community.",
+    "fr": "Celui qui tient une abbaye ou un prieuré en commende, souvent un prélat ou un laïc étranger à la communauté."
+   }
+  },
+  {
+   "id": "riforma",
+   "sezione": "governo",
+   "it": "riforma",
+   "en": "reform",
+   "fr": "réforme",
+   "cottineau": "réformé par",
+   "cerca": "réformée?s?|réforme",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [],
+   "def": {
+    "it": "Ritorno di una casa a un’osservanza più stretta, spesso con l’ingresso in una congregazione.",
+    "en": "Return of a house to stricter observance, often by joining a congregation.",
+    "fr": "Retour d’une maison à une observance plus stricte, souvent par l’entrée dans une congrégation."
+   },
+   "nota": {
+    "it": "Con la maiuscola («la Réforme») è la Riforma protestante. Il conteggio comprende i due sensi.",
+    "en": "With a capital (“la Réforme”) it is the Protestant Reformation. The count includes both senses.",
+    "fr": "Avec la majuscule (« la Réforme »), il s’agit de la Réforme protestante. Le décompte réunit les deux sens."
+   }
+  },
+  {
+   "id": "secolarizzazione",
+   "sezione": "governo",
+   "it": "secolarizzazione",
+   "en": "secularisation",
+   "fr": "sécularisation",
+   "cottineau": "sécularisé",
+   "cerca": "sécularisée?s?|sécularisation",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "TLFi, séculariser",
+     "u": "https://www.cnrtl.fr/definition/s%C3%A9culariser"
+    },
+    {
+     "t": "Treccani, secolarizzare",
+     "u": "https://www.treccani.it/vocabolario/secolarizzare/"
+    },
+    {
+     "t": "Wikipedia (en), Secularization (church property)",
+     "u": "https://en.wikipedia.org/wiki/Secularization_(church_property)"
+    }
+   ],
+   "def": {
+    "it": "Passaggio di una casa dallo stato regolare a quello secolare (per esempio da monaci a canonici secolari), oppure dei suoi beni all’autorità civile.",
+    "en": "Change of a house from regular to secular status (for example from monks to secular canons), or transfer of its property to civil authority.",
+    "fr": "Passage d’une maison de l’état régulier à l’état séculier (par exemple de moines à chanoines séculiers), ou de ses biens au domaine public."
+   },
+   "nota": {
+    "it": "I due sensi vanno tenuti distinti: nel primo la chiesa resta aperta con altro clero.",
+    "en": "The two senses must be kept apart: in the first the church goes on with different clergy.",
+    "fr": "Les deux sens sont à distinguer : dans le premier, l’église subsiste avec un autre clergé."
+   }
+  },
+  {
+   "id": "soppressione",
+   "sezione": "governo",
+   "it": "soppressione",
+   "en": "suppression",
+   "fr": "suppression",
+   "cottineau": "supprimé, suppr.",
+   "cerca": "supprimée?s?|suppression|suppr\\.",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Catholic Encyclopedia, Suppression of Monasteries",
+     "u": "https://www.newadvent.org/cathen/10453a.htm"
+    }
+   ],
+   "def": {
+    "it": "Chiusura di una casa religiosa per decisione dell’autorità, civile o ecclesiastica.",
+    "en": "Closure of a religious house by decision of the civil or Church authorities.",
+    "fr": "Fermeture d’une maison religieuse par décision de l’autorité, civile ou ecclésiastique."
+   }
+  },
+  {
+   "id": "dissoluzione",
+   "sezione": "governo",
+   "it": "dissoluzione dei monasteri",
+   "en": "dissolution of the monasteries",
+   "fr": "dissolution des monastères",
+   "cottineau": "dissolution",
+   "cerca": "dissolution",
+   "wikidata": "Q759837",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q759837"
+    },
+    {
+     "t": "Wikipedia (en), Dissolution of the monasteries",
+     "u": "https://en.wikipedia.org/wiki/Dissolution_of_the_monasteries"
+    },
+    {
+     "t": "Wikipedia (fr), Dissolution des monastères",
+     "u": "https://fr.wikipedia.org/wiki/Dissolution_des_monast%C3%A8res"
+    }
+   ],
+   "def": {
+    "it": "Soppressione delle case religiose d’Inghilterra, Galles e Irlanda sotto Enrico VIII, tra il 1536 e il 1541.",
+    "en": "Suppression of the religious houses of England, Wales and Ireland under Henry VIII, between 1536 and 1541.",
+    "fr": "Suppression des maisons religieuses d’Angleterre, du pays de Galles et d’Irlande sous Henri VIII, entre 1536 et 1541."
+   }
+  },
+  {
+   "id": "avvocato",
+   "sezione": "governo",
+   "it": "avvocato (di un monastero)",
+   "en": "advocate; Vogt",
+   "fr": "avoué",
+   "cottineau": "",
+   "cerca": "avoué|avoués|avouerie",
+   "wikidata": "Q677907",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q677907"
+    },
+    {
+     "t": "Wikipedia (it), Avvocazia",
+     "u": "https://it.wikipedia.org/wiki/Avvocazia"
+    },
+    {
+     "t": "Wikipedia (en), Advocatus",
+     "u": "https://en.wikipedia.org/wiki/Advocatus"
+    },
+    {
+     "t": "Wikipedia (fr), Avouerie",
+     "u": "https://fr.wikipedia.org/wiki/Avouerie"
+    }
+   ],
+   "def": {
+    "it": "Signore laico incaricato di proteggere un’abbazia e di rappresentarla nelle cause e nelle armi.",
+    "en": "Lay lord charged with protecting an abbey and representing it in lawsuits and in arms.",
+    "fr": "Seigneur laïc chargé de protéger une abbaye et de la représenter en justice et par les armes."
+   }
+  },
+  {
+   "id": "abate",
+   "sezione": "persone",
+   "it": "abate",
+   "en": "abbot",
+   "fr": "abbé",
+   "cottineau": "",
+   "cerca": "abbés?",
+   "wikidata": "Q103163",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q103163"
+    },
+    {
+     "t": "Wikipedia (it), Abate",
+     "u": "https://it.wikipedia.org/wiki/Abate"
+    },
+    {
+     "t": "Wikipedia (en), Abbot",
+     "u": "https://en.wikipedia.org/wiki/Abbot"
+    },
+    {
+     "t": "Wikipedia (fr), Abbé",
+     "u": "https://fr.wikipedia.org/wiki/Abb%C3%A9"
+    }
+   ],
+   "def": {
+    "it": "Superiore di un’abbazia di monaci o di canonici regolari.",
+    "en": "Superior of an abbey of monks or canons regular.",
+    "fr": "Supérieur d’une abbaye de moines ou de chanoines réguliers."
+   },
+   "esempio": 590
+  },
+  {
+   "id": "badessa",
+   "sezione": "persone",
+   "it": "badessa",
+   "en": "abbess",
+   "fr": "abbesse",
+   "cottineau": "",
+   "cerca": "abbesses?",
+   "wikidata": "Q1646408",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1646408"
+    },
+    {
+     "t": "Wikipedia (it), Badessa",
+     "u": "https://it.wikipedia.org/wiki/Badessa"
+    }
+   ],
+   "def": {
+    "it": "Superiora di un’abbazia femminile.",
+    "en": "Superior of an abbey of women.",
+    "fr": "Supérieure d’une abbaye de femmes."
+   }
+  },
+  {
+   "id": "priore",
+   "sezione": "persone",
+   "it": "priore, priora",
+   "en": "prior, prioress",
+   "fr": "prieur, prieure",
+   "cottineau": "",
+   "cerca": "prieure?s?",
+   "wikidata": "Q830337",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q830337"
+    },
+    {
+     "t": "Wikipedia (en), Prior (ecclesiastical)",
+     "u": "https://en.wikipedia.org/wiki/Prior_(ecclesiastical)"
+    },
+    {
+     "t": "Wikipedia (fr), Prieur",
+     "u": "https://fr.wikipedia.org/wiki/Prieur"
+    },
+    {
+     "t": "Catholic Encyclopedia, Prior",
+     "u": "https://www.newadvent.org/cathen/12427c.htm"
+    }
+   ],
+   "def": {
+    "it": "Superiore di un priorato. In un’abbazia, il priore claustrale è il primo dopo l’abate.",
+    "en": "Superior of a priory. In an abbey, the claustral prior ranks first after the abbot.",
+    "fr": "Supérieur d’un prieuré. Dans une abbaye, le prieur claustral est le premier après l’abbé."
+   }
+  },
+  {
+   "id": "prevosto",
+   "sezione": "persone",
+   "it": "preposito, prevosto",
+   "en": "provost",
+   "fr": "prévôt",
+   "cottineau": "",
+   "cerca": "prévôts?",
+   "wikidata": "Q756215",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q756215"
+    },
+    {
+     "t": "Wikipedia (it), Prevosto",
+     "u": "https://it.wikipedia.org/wiki/Prevosto"
+    },
+    {
+     "t": "Wikipedia (en), Provost (religion)",
+     "u": "https://en.wikipedia.org/wiki/Provost_(religion)"
+    },
+    {
+     "t": "Wikipedia (fr), Prévôt (religion)",
+     "u": "https://fr.wikipedia.org/wiki/Pr%C3%A9v%C3%B4t_(religion)"
+    }
+   ],
+   "def": {
+    "it": "Superiore di alcune case, soprattutto di canonici, o dignitario di un capitolo.",
+    "en": "Superior of certain houses, especially of canons, or dignitary of a chapter.",
+    "fr": "Supérieur de certaines maisons, surtout de chanoines, ou dignitaire d’un chapitre."
+   }
+  },
+  {
+   "id": "monaco",
+   "sezione": "persone",
+   "it": "monaco",
+   "en": "monk",
+   "fr": "moine",
+   "cottineau": "",
+   "cerca": "moines?",
+   "wikidata": "Q733786",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q733786"
+    },
+    {
+     "t": "Wikipedia (en), Monk",
+     "u": "https://en.wikipedia.org/wiki/Monk"
+    },
+    {
+     "t": "Wikipedia (fr), Moine",
+     "u": "https://fr.wikipedia.org/wiki/Moine"
+    }
+   ],
+   "def": {
+    "it": "Religioso che vive in monastero secondo una regola.",
+    "en": "Man who lives in a monastery under a rule.",
+    "fr": "Religieux qui vit au monastère selon une règle."
+   }
+  },
+  {
+   "id": "monaca",
+   "sezione": "persone",
+   "it": "monaca",
+   "en": "nun",
+   "fr": "moniale; religieuse",
+   "cottineau": "moniales, religieuses, filles",
+   "cerca": "moniales?|religieuses?",
+   "wikidata": "Q191808",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q191808"
+    },
+    {
+     "t": "Wikipedia (it), Monachesimo femminile",
+     "u": "https://it.wikipedia.org/wiki/Monachesimo_femminile"
+    },
+    {
+     "t": "Wikipedia (en), Nun",
+     "u": "https://en.wikipedia.org/wiki/Nun"
+    },
+    {
+     "t": "Wikipedia (fr), Religieuse",
+     "u": "https://fr.wikipedia.org/wiki/Religieuse"
+    }
+   ],
+   "def": {
+    "it": "Religiosa che vive in monastero secondo una regola.",
+    "en": "Woman who lives in a monastery under a rule.",
+    "fr": "Religieuse qui vit au monastère selon une règle."
+   },
+   "nota": {
+    "it": "«Monastère de filles» nel Cottineau significa monastero femminile, non monastero di bambine.",
+    "en": "In Cottineau “monastère de filles” means a monastery of women, not of girls.",
+    "fr": "Chez Cottineau, « monastère de filles » signifie monastère de femmes."
+   }
+  },
+  {
+   "id": "converso",
+   "sezione": "persone",
+   "it": "converso, conversa",
+   "en": "lay brother, lay sister",
+   "fr": "convers, converse",
+   "cottineau": "",
+   "cerca": "convers|converses?",
+   "wikidata": "Q135450",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q135450"
+    },
+    {
+     "t": "Wikipedia (it), Frate converso",
+     "u": "https://it.wikipedia.org/wiki/Frate_converso"
+    },
+    {
+     "t": "Wikipedia (fr), Frère lai",
+     "u": "https://fr.wikipedia.org/wiki/Fr%C3%A8re_lai"
+    }
+   ],
+   "def": {
+    "it": "Religioso addetto soprattutto al lavoro manuale, distinto dai monaci di coro.",
+    "en": "Religious engaged mainly in manual work, as distinct from the choir monks.",
+    "fr": "Religieux voué surtout aux travaux manuels, distinct des moines de chœur."
+   }
+  },
+  {
+   "id": "canonico-regolare",
+   "sezione": "persone",
+   "it": "canonico regolare",
+   "en": "canon regular",
+   "fr": "chanoine régulier",
+   "cottineau": "",
+   "cerca": "chanoines? réguliers?",
+   "wikidata": "Q89566537",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q89566537"
+    },
+    {
+     "t": "Wikipedia (it), Canonici regolari",
+     "u": "https://it.wikipedia.org/wiki/Canonici_regolari"
+    },
+    {
+     "t": "Wikipedia (en), Canon regular",
+     "u": "https://en.wikipedia.org/wiki/Canon_regular"
+    },
+    {
+     "t": "Wikipedia (fr), Chanoine régulier",
+     "u": "https://fr.wikipedia.org/wiki/Chanoine_r%C3%A9gulier"
+    }
+   ],
+   "def": {
+    "it": "Canonico che ha fatto voti e vive in comunità sotto una regola, di solito quella di sant’Agostino.",
+    "en": "Canon who has taken vows and lives in community under a rule, usually that of Saint Augustine.",
+    "fr": "Chanoine qui a prononcé des vœux et vit en communauté sous une règle, d’ordinaire celle de saint Augustin."
+   }
+  },
+  {
+   "id": "canonico-secolare",
+   "sezione": "persone",
+   "it": "canonico secolare",
+   "en": "secular canon",
+   "fr": "chanoine séculier",
+   "cottineau": "",
+   "cerca": "chanoines? séculiers?|clercs séculiers",
+   "wikidata": "Q1104153",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1104153"
+    },
+    {
+     "t": "Wikipedia (it), Canonico",
+     "u": "https://it.wikipedia.org/wiki/Canonico"
+    },
+    {
+     "t": "Wikipedia (en), Canon (title)",
+     "u": "https://en.wikipedia.org/wiki/Canon_(title)"
+    },
+    {
+     "t": "Wikipedia (fr), Chanoine",
+     "u": "https://fr.wikipedia.org/wiki/Chanoine"
+    }
+   ],
+   "def": {
+    "it": "Membro del capitolo di una cattedrale o di una collegiata, senza voti religiosi.",
+    "en": "Member of the chapter of a cathedral or collegiate church, without religious vows.",
+    "fr": "Membre du chapitre d’une cathédrale ou d’une collégiale, sans vœux de religion."
+   }
+  },
+  {
+   "id": "canonichessa",
+   "sezione": "persone",
+   "it": "canonichessa",
+   "en": "canoness",
+   "fr": "chanoinesse",
+   "cottineau": "",
+   "cerca": "chanoinesses?",
+   "wikidata": "Q913870",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q913870"
+    },
+    {
+     "t": "Wikipedia (it), Canonichessa",
+     "u": "https://it.wikipedia.org/wiki/Canonichessa"
+    },
+    {
+     "t": "Wikipedia (en), Canoness",
+     "u": "https://en.wikipedia.org/wiki/Canoness"
+    },
+    {
+     "t": "Wikipedia (fr), Chanoinesse",
+     "u": "https://fr.wikipedia.org/wiki/Chanoinesse"
+    }
+   ],
+   "def": {
+    "it": "Donna che appartiene a una comunità di tipo canonicale, regolare (con i voti) o secolare.",
+    "en": "Woman belonging to a community of the canonical type, regular (with vows) or secular.",
+    "fr": "Femme appartenant à une communauté de type canonial, régulière (avec des vœux) ou séculière."
+   }
+  },
+  {
+   "id": "camerario",
+   "sezione": "persone",
+   "it": "camerario; camerlengo (ufficio: camerlengheria)",
+   "en": "chamberlain (office: chamberlainship)",
+   "fr": "chambrier (office: chambrerie)",
+   "cottineau": "chambrerie",
+   "cerca": "chambrerie|chambriers?",
+   "wikidata": "",
+   "incerti": [
+    "it"
+   ],
+   "fonti": [
+    {
+     "t": "TLFi, chambrier",
+     "u": "https://www.cnrtl.fr/definition/chambrier"
+    },
+    {
+     "t": "Treccani, camerario",
+     "u": "https://www.treccani.it/vocabolario/camerario/"
+    },
+    {
+     "t": "F. A. Gasquet, English Monastic Life",
+     "u": "https://gutenberg.org/cache/epub/42614/pg42614-images.html"
+    }
+   ],
+   "def": {
+    "it": "Ufficiale di un monastero che si occupa di vestiario, biancheria e laboratori, con rendite proprie.",
+    "en": "Officer of a monastery in charge of clothing, linen and workshops, with an income of his own.",
+    "fr": "Officier d’un monastère chargé des vêtements, du linge et des ateliers, avec des revenus propres."
+   },
+   "nota": {
+    "it": "Nel Cottineau si trovano priorati «uniti alla chambrerie», cioè le cui rendite vanno a questo ufficio. In italiano sono in uso due nomi; i compiti variavano da casa a casa.",
+    "en": "Cottineau records priories “united to the chambrerie”, whose income went to this office. Duties varied from house to house.",
+    "fr": "Cottineau signale des prieurés « unis à la chambrerie », dont les revenus allaient à cet office. Les tâches variaient d’une maison à l’autre."
+   }
+  },
+  {
+   "id": "sacrista",
+   "sezione": "persone",
+   "it": "sacrista (ufficio: sacristia)",
+   "en": "sacrist (office: sacristy)",
+   "fr": "sacristain (office: sacristie)",
+   "cottineau": "sacristie",
+   "cerca": "sacristie|sacristains?|sacristes?",
+   "wikidata": "Q1365552",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1365552"
+    },
+    {
+     "t": "Wikipedia (en), Sacristan",
+     "u": "https://en.wikipedia.org/wiki/Sacristan"
+    },
+    {
+     "t": "Wikipedia (fr), Sacristain",
+     "u": "https://fr.wikipedia.org/wiki/Sacristain"
+    },
+    {
+     "t": "Catholic Encyclopedia, Obedientiaries",
+     "u": "https://www.catholic.com/encyclopedia/obedientiaries"
+    }
+   ],
+   "def": {
+    "it": "Ufficiale di un monastero responsabile della chiesa e di quanto serve al culto.",
+    "en": "Officer of a monastery responsible for the church and everything needed for worship.",
+    "fr": "Officier d’un monastère responsable de l’église et de ce qui sert au culte."
+   }
+  },
+  {
+   "id": "elemosiniere",
+   "sezione": "persone",
+   "it": "elemosiniere (ufficio: elemosineria)",
+   "en": "almoner (office: almonry)",
+   "fr": "aumônier (office: aumônerie)",
+   "cottineau": "aumônerie",
+   "cerca": "aumônerie|aumôniers?",
+   "wikidata": "Q1657500",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1657500"
+    },
+    {
+     "t": "Wikipedia (it), Elemosiniere",
+     "u": "https://it.wikipedia.org/wiki/Elemosiniere"
+    },
+    {
+     "t": "Wikipedia (en), Almoner",
+     "u": "https://en.wikipedia.org/wiki/Almoner"
+    },
+    {
+     "t": "Wikipedia (fr), Aumônier",
+     "u": "https://fr.wikipedia.org/wiki/Aum%C3%B4nier"
+    },
+    {
+     "t": "F. A. Gasquet, English Monastic Life",
+     "u": "https://gutenberg.org/cache/epub/42614/pg42614-images.html"
+    }
+   ],
+   "def": {
+    "it": "Ufficiale di un monastero che distribuisce ai poveri cibo, vesti e denaro.",
+    "en": "Officer of a monastery who distributes food, clothing and money to the poor.",
+    "fr": "Officier d’un monastère qui distribue aux pauvres nourriture, vêtements et argent."
+   },
+   "nota": {
+    "it": "Nel francese di oggi «aumônier» è anche il cappellano.",
+    "en": "In modern French “aumônier” is also a chaplain.",
+    "fr": "Dans le français actuel, « aumônier » désigne aussi le chapelain."
+   }
+  },
+  {
+   "id": "infermiere",
+   "sezione": "persone",
+   "it": "infermiere (ufficio: infermeria)",
+   "en": "infirmarian (office: infirmary)",
+   "fr": "infirmier (office: infirmerie)",
+   "cottineau": "infirmerie",
+   "cerca": "infirmerie|infirmiers?",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Catholic Encyclopedia, Obedientiaries",
+     "u": "https://www.catholic.com/encyclopedia/obedientiaries"
+    },
+    {
+     "t": "F. A. Gasquet, English Monastic Life",
+     "u": "https://gutenberg.org/cache/epub/42614/pg42614-images.html"
+    }
+   ],
+   "def": {
+    "it": "Ufficiale di un monastero che cura i confratelli malati e anziani.",
+    "en": "Officer of a monastery who cares for its sick and infirm.",
+    "fr": "Officier d’un monastère qui soigne les religieux malades et âgés."
+   }
+  },
+  {
+   "id": "cellerario",
+   "sezione": "persone",
+   "it": "cellerario",
+   "en": "cellarer",
+   "fr": "cellérier",
+   "cottineau": "",
+   "cerca": "cellériers?|cellérerie",
+   "wikidata": "Q1053028",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1053028"
+    },
+    {
+     "t": "Wikipedia (fr), Cellérier",
+     "u": "https://fr.wikipedia.org/wiki/Cell%C3%A9rier"
+    },
+    {
+     "t": "Catholic Encyclopedia, Obedientiaries",
+     "u": "https://www.catholic.com/encyclopedia/obedientiaries"
+    }
+   ],
+   "def": {
+    "it": "Ufficiale di un monastero che provvede ai viveri e all’amministrazione dei beni.",
+    "en": "Officer of a monastery in charge of provisions and general management.",
+    "fr": "Officier d’un monastère chargé des vivres et de l’administration des biens."
+   }
+  },
+  {
+   "id": "benedettini",
+   "sezione": "ordini",
+   "it": "benedettini, benedettine",
+   "en": "Benedictines",
+   "fr": "bénédictins, bénédictines",
+   "cottineau": "",
+   "cerca": "bénédictine?s?",
+   "wikidata": "Q131132",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q131132"
+    }
+   ],
+   "def": {
+    "it": "Monaci e monache che seguono la regola di san Benedetto.",
+    "en": "Monks and nuns who follow the Rule of Saint Benedict.",
+    "fr": "Moines et moniales qui suivent la règle de saint Benoît."
+   }
+  },
+  {
+   "id": "cluniacensi",
+   "sezione": "ordini",
+   "it": "cluniacensi",
+   "en": "Cluniacs",
+   "fr": "clunisiens",
+   "cottineau": "clunistes",
+   "cerca": "clunistes?",
+   "wikidata": "Q1529391",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1529391"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione cluniacense",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_cluniacense"
+    },
+    {
+     "t": "Wikipedia (en), Cluniac Order",
+     "u": "https://en.wikipedia.org/wiki/Cluniac_Order"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre de Cluny",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_de_Cluny"
+    }
+   ],
+   "def": {
+    "it": "Benedettini dell’ordine guidato dall’abbazia di Cluny, nato nel X secolo.",
+    "en": "Benedictines of the order headed by the abbey of Cluny, which arose in the 10th century.",
+    "fr": "Bénédictins de l’ordre dirigé par l’abbaye de Cluny, né au Xe siècle."
+   },
+   "nota": {
+    "it": "Il Cottineau scrive «clunistes»; nel francese di oggi si usa «clunisiens».",
+    "en": "Cottineau writes “clunistes”; present-day French uses “clunisiens”.",
+    "fr": "Cottineau écrit « clunistes » ; l’usage actuel est « clunisiens »."
+   }
+  },
+  {
+   "id": "cistercensi",
+   "sezione": "ordini",
+   "it": "cistercensi",
+   "en": "Cistercians",
+   "fr": "cisterciens, cisterciennes",
+   "cottineau": "",
+   "cerca": "cistercien(?:ne)?s?|cist\\.",
+   "wikidata": "Q166861",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q166861"
+    },
+    {
+     "t": "Wikipedia (it), Ordine cistercense",
+     "u": "https://it.wikipedia.org/wiki/Ordine_cistercense"
+    }
+   ],
+   "def": {
+    "it": "Ordine nato dall’abbazia di Cîteaux, in Borgogna, fondata nel 1098.",
+    "en": "Order that arose from the abbey of Cîteaux in Burgundy, founded in 1098.",
+    "fr": "Ordre issu de l’abbaye de Cîteaux, en Bourgogne, fondée en 1098."
+   }
+  },
+  {
+   "id": "trappisti",
+   "sezione": "ordini",
+   "it": "trappisti",
+   "en": "Trappists",
+   "fr": "trappistes",
+   "cottineau": "",
+   "cerca": "trappist(?:e|ine)s?",
+   "wikidata": "Q276223",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q276223"
+    },
+    {
+     "t": "Wikipedia (it), Cistercensi della stretta osservanza",
+     "u": "https://it.wikipedia.org/wiki/Cistercensi_della_stretta_osservanza"
+    },
+    {
+     "t": "Wikipedia (en), Trappists",
+     "u": "https://en.wikipedia.org/wiki/Trappists"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre cistercien de la Stricte Observance",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_cistercien_de_la_Stricte_Observance"
+    }
+   ],
+   "def": {
+    "it": "Cistercensi della stretta osservanza, dalla riforma dell’abbazia di La Trappe.",
+    "en": "Cistercians of the Strict Observance, from the reform of the abbey of La Trappe.",
+    "fr": "Cisterciens de la stricte observance, issus de la réforme de l’abbaye de La Trappe."
+   }
+  },
+  {
+   "id": "foglianti",
+   "sezione": "ordini",
+   "it": "foglianti",
+   "en": "Feuillants",
+   "fr": "feuillants",
+   "cottineau": "",
+   "cerca": "feuillant(?:ine)?s?",
+   "wikidata": "Q1410147",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1410147"
+    },
+    {
+     "t": "Wikipedia (it), Foglianti",
+     "u": "https://it.wikipedia.org/wiki/Foglianti"
+    },
+    {
+     "t": "Wikipedia (en), Congregation of the Feuillants",
+     "u": "https://en.wikipedia.org/wiki/Congregation_of_the_Feuillants"
+    },
+    {
+     "t": "Wikipedia (fr), Feuillants",
+     "u": "https://fr.wikipedia.org/wiki/Feuillants"
+    }
+   ],
+   "def": {
+    "it": "Congregazione cistercense riformata, nata nel Cinquecento a Les Feuillants, presso Tolosa.",
+    "en": "Reformed Cistercian congregation that began in the 16th century at Les Feuillants, near Toulouse.",
+    "fr": "Congrégation cistercienne réformée, née au XVIe siècle aux Feuillants, près de Toulouse."
+   }
+  },
+  {
+   "id": "certosini",
+   "sezione": "ordini",
+   "it": "certosini, certosine",
+   "en": "Carthusians",
+   "fr": "chartreux, moniales chartreuses",
+   "cottineau": "Chartreusines (le monache)",
+   "cerca": "chartreux|chartreusines?",
+   "wikidata": "Q220979",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q220979"
+    },
+    {
+     "t": "Wikipedia (it), Ordine certosino",
+     "u": "https://it.wikipedia.org/wiki/Ordine_certosino"
+    }
+   ],
+   "def": {
+    "it": "Ordine fondato da san Bruno nel 1084, che unisce vita eremitica e vita comune.",
+    "en": "Order founded by Saint Bruno in 1084, combining the life of hermits with life in common.",
+    "fr": "Ordre fondé par saint Bruno en 1084, qui unit vie érémitique et vie commune."
+   }
+  },
+  {
+   "id": "camaldolesi",
+   "sezione": "ordini",
+   "it": "camaldolesi",
+   "en": "Camaldolese",
+   "fr": "camaldules",
+   "cottineau": "Camaldules, Camaldolésines",
+   "cerca": "camaldules?|camaldolésines?",
+   "wikidata": "Q591832",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q591832"
+    },
+    {
+     "t": "Wikipedia (en), Camaldolese",
+     "u": "https://en.wikipedia.org/wiki/Camaldolese"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre camaldule",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_camaldule"
+    }
+   ],
+   "def": {
+    "it": "Benedettini della riforma avviata da san Romualdo a Camaldoli, in Toscana.",
+    "en": "Benedictines of the reform begun by Saint Romuald at Camaldoli in Tuscany.",
+    "fr": "Bénédictins de la réforme lancée par saint Romuald à Camaldoli, en Toscane."
+   }
+  },
+  {
+   "id": "vallombrosani",
+   "sezione": "ordini",
+   "it": "vallombrosani",
+   "en": "Vallombrosans",
+   "fr": "vallombrosains",
+   "cottineau": "Vallombrosins",
+   "cerca": "vallombrosins?",
+   "wikidata": "Q1999843",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1999843"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione vallombrosana",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_vallombrosana"
+    },
+    {
+     "t": "Wikipedia (en), Vallombrosians",
+     "u": "https://en.wikipedia.org/wiki/Vallombrosians"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre de Vallombreuse",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_de_Vallombreuse"
+    }
+   ],
+   "def": {
+    "it": "Benedettini della congregazione fondata da san Giovanni Gualberto a Vallombrosa.",
+    "en": "Benedictines of the congregation founded by Saint John Gualbert at Vallombrosa.",
+    "fr": "Bénédictins de la congrégation fondée par saint Jean Gualbert à Vallombreuse."
+   },
+   "nota": {
+    "it": "Il Cottineau scrive «Vallombrosins»; oggi si usa «vallombrosains» o «ordre de Vallombreuse».",
+    "en": "Cottineau writes “Vallombrosins”; present-day French uses “vallombrosains” or “ordre de Vallombreuse”.",
+    "fr": "Cottineau écrit « Vallombrosins » ; l’usage actuel est « vallombrosains » ou « ordre de Vallombreuse »."
+   }
+  },
+  {
+   "id": "olivetani",
+   "sezione": "ordini",
+   "it": "olivetani",
+   "en": "Olivetans",
+   "fr": "olivétains",
+   "cottineau": "",
+   "cerca": "olivétain(?:e)?s?",
+   "wikidata": "Q572102",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q572102"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione olivetana",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_olivetana"
+    },
+    {
+     "t": "Wikipedia (en), Olivetans",
+     "u": "https://en.wikipedia.org/wiki/Olivetans"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre du Mont-Olivet",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_du_Mont-Olivet"
+    }
+   ],
+   "def": {
+    "it": "Benedettini della congregazione di Monte Oliveto, presso Siena, fondata nel 1313.",
+    "en": "Benedictines of the congregation of Monte Oliveto, near Siena, founded in 1313.",
+    "fr": "Bénédictins de la congrégation du Mont-Olivet, près de Sienne, fondée en 1313."
+   }
+  },
+  {
+   "id": "celestini",
+   "sezione": "ordini",
+   "it": "celestini",
+   "en": "Celestines",
+   "fr": "célestins",
+   "cottineau": "",
+   "cerca": "célestins?",
+   "wikidata": "Q1093546",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1093546"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione dei celestini",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_dei_celestini"
+    },
+    {
+     "t": "Wikipedia (en), Celestines",
+     "u": "https://en.wikipedia.org/wiki/Celestines"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre des Célestins",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_des_C%C3%A9lestins"
+    }
+   ],
+   "def": {
+    "it": "Congregazione di tradizione benedettina fondata da Pietro del Morrone, poi papa Celestino V.",
+    "en": "Congregation in the Benedictine tradition founded by Pietro del Morrone, later Pope Celestine V.",
+    "fr": "Congrégation de tradition bénédictine fondée par Pierre de Morrone, plus tard pape sous le nom de Célestin V."
+   }
+  },
+  {
+   "id": "silvestrini",
+   "sezione": "ordini",
+   "it": "silvestrini",
+   "en": "Sylvestrines",
+   "fr": "sylvestrins",
+   "cottineau": "Silvestrins",
+   "cerca": "silvestrins?",
+   "wikidata": "Q2093868",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q2093868"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione silvestrina",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_silvestrina"
+    },
+    {
+     "t": "Wikipedia (en), Sylvestrines",
+     "u": "https://en.wikipedia.org/wiki/Sylvestrines"
+    }
+   ],
+   "def": {
+    "it": "Congregazione benedettina fondata nel 1231 da san Silvestro Guzzolini.",
+    "en": "Benedictine congregation founded in 1231 by Saint Sylvester Guzzolini.",
+    "fr": "Congrégation bénédictine fondée en 1231 par saint Silvestre Guzzolini."
+   }
+  },
+  {
+   "id": "verginiani",
+   "sezione": "ordini",
+   "it": "congregazione verginiana (di Montevergine)",
+   "en": "Order of Monte Vergine",
+   "fr": "ordre de Montevergine",
+   "cottineau": "Montevergine",
+   "cerca": "montevergine",
+   "wikidata": "Q3827629",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q3827629"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione verginiana",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_verginiana"
+    }
+   ],
+   "def": {
+    "it": "Congregazione benedettina nata dall’abbazia di Montevergine, in Campania.",
+    "en": "Benedictine congregation that arose from the abbey of Montevergine in Campania.",
+    "fr": "Congrégation bénédictine issue de l’abbaye de Montevergine, en Campanie."
+   }
+  },
+  {
+   "id": "santa-giustina",
+   "sezione": "ordini",
+   "it": "congregazione di Santa Giustina, poi cassinese",
+   "en": "Congregation of Santa Giustina, later Cassinese",
+   "fr": "congrégation de Sainte-Justine, puis du Mont-Cassin",
+   "cottineau": "Congrégation de Ste-Justine",
+   "cerca": "ste-justine",
+   "wikidata": "Q1048373",
+   "incerti": [
+    "fr"
+   ],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1048373"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione cassinese",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_cassinese"
+    }
+   ],
+   "def": {
+    "it": "Congregazione benedettina nata dalla riforma di Ludovico Barbo a Santa Giustina di Padova.",
+    "en": "Benedictine congregation that arose from Ludovico Barbo’s reform at Santa Giustina in Padua.",
+    "fr": "Congrégation bénédictine issue de la réforme de Ludovico Barbo à Sainte-Justine de Padoue."
+   },
+   "nota": {
+    "it": "La seconda parte della forma francese è una traduzione, non riscontrata in una voce dedicata.",
+    "en": "The second half of the French form is a translation, not confirmed in a dedicated entry.",
+    "fr": "La seconde partie de la forme française est une traduction, non confirmée par une notice propre."
+   }
+  },
+  {
+   "id": "bursfelde",
+   "sezione": "ordini",
+   "it": "congregazione di Bursfelde",
+   "en": "Bursfelde Congregation",
+   "fr": "congrégation de Bursfelde",
+   "cottineau": "Congrégation de Bursfeld",
+   "cerca": "bursfelde?",
+   "wikidata": "Q1017044",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1017044"
+    },
+    {
+     "t": "Wikipedia (en), Bursfelde Congregation",
+     "u": "https://en.wikipedia.org/wiki/Bursfelde_Congregation"
+    },
+    {
+     "t": "Wikipedia (fr), Congrégation de Bursfelde",
+     "u": "https://fr.wikipedia.org/wiki/Congr%C3%A9gation_de_Bursfelde"
+    }
+   ],
+   "def": {
+    "it": "Unione di monasteri benedettini, soprattutto tedeschi, nata dalla riforma dell’abbazia di Bursfelde nel XV secolo.",
+    "en": "Union of mainly German Benedictine monasteries, from the reform of Bursfelde Abbey in the 15th century.",
+    "fr": "Union de monastères bénédictins, surtout allemands, née de la réforme de l’abbaye de Bursfelde au XVe siècle."
+   }
+  },
+  {
+   "id": "mauristi",
+   "sezione": "ordini",
+   "it": "maurini, mauristi",
+   "en": "Maurists",
+   "fr": "mauristes",
+   "cottineau": "",
+   "cerca": "mauristes?",
+   "wikidata": "Q585854",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q585854"
+    },
+    {
+     "t": "Wikipedia (it), Congregazione di San Mauro",
+     "u": "https://it.wikipedia.org/wiki/Congregazione_di_San_Mauro"
+    },
+    {
+     "t": "Wikipedia (fr), Congrégation de Saint-Maur",
+     "u": "https://fr.wikipedia.org/wiki/Congr%C3%A9gation_de_Saint-Maur"
+    }
+   ],
+   "def": {
+    "it": "Benedettini francesi della congregazione di San Mauro, fondata nel 1618 e nota per gli studi storici.",
+    "en": "French Benedictines of the Congregation of Saint Maur, founded in 1618 and known for historical scholarship.",
+    "fr": "Bénédictins français de la congrégation de Saint-Maur, fondée en 1618 et réputée pour ses travaux historiques."
+   }
+  },
+  {
+   "id": "vannisti",
+   "sezione": "ordini",
+   "it": "congregazione dei Santi Vitone e Idulfo (Saint-Vanne)",
+   "en": "Congregation of St. Vanne",
+   "fr": "vannistes",
+   "cottineau": "Vannistes",
+   "cerca": "vannistes?",
+   "wikidata": "Q1132956",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1132956"
+    },
+    {
+     "t": "Wikipedia (en), Congregation of St. Vanne",
+     "u": "https://en.wikipedia.org/wiki/Congregation_of_St._Vanne"
+    },
+    {
+     "t": "Wikipedia (fr), Congrégation de Saint-Vanne et Saint-Hydulphe",
+     "u": "https://fr.wikipedia.org/wiki/Congr%C3%A9gation_de_Saint-Vanne_et_Saint-Hydulphe"
+    }
+   ],
+   "def": {
+    "it": "Benedettini della congregazione di Saint-Vanne e Saint-Hydulphe, fondata in Lorena nel 1604.",
+    "en": "Benedictines of the Congregation of Saint-Vanne and Saint-Hydulphe, founded in Lorraine in 1604.",
+    "fr": "Bénédictins de la congrégation de Saint-Vanne et Saint-Hydulphe, fondée en Lorraine en 1604."
+   }
+  },
+  {
+   "id": "grandmontani",
+   "sezione": "ordini",
+   "it": "grandmontani",
+   "en": "Grandmontines",
+   "fr": "grandmontains",
+   "cottineau": "",
+   "cerca": "grandmontain(?:e)?s?",
+   "wikidata": "Q1542121",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1542121"
+    },
+    {
+     "t": "Wikipedia (it), Ordine di Grandmont",
+     "u": "https://it.wikipedia.org/wiki/Ordine_di_Grandmont"
+    },
+    {
+     "t": "Wikipedia (en), Grandmontines",
+     "u": "https://en.wikipedia.org/wiki/Grandmontines"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre de Grandmont",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_de_Grandmont"
+    }
+   ],
+   "def": {
+    "it": "Ordine di Grandmont, nel Limosino, legato a santo Stefano di Muret e sciolto nel 1772.",
+    "en": "Order of Grandmont in the Limousin, linked to Saint Stephen of Muret and dissolved in 1772.",
+    "fr": "Ordre de Grandmont, en Limousin, lié à saint Étienne de Muret et dissous en 1772."
+   }
+  },
+  {
+   "id": "fontevristi",
+   "sezione": "ordini",
+   "it": "fontevristi, fontevriste",
+   "en": "Order of Fontevraud",
+   "fr": "fontevristes",
+   "cottineau": "",
+   "cerca": "fontevristes?",
+   "wikidata": "Q20104492",
+   "incerti": [
+    "it"
+   ],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q20104492"
+    },
+    {
+     "t": "Wikipedia (en), Order of Fontevraud",
+     "u": "https://en.wikipedia.org/wiki/Order_of_Fontevraud"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre de Fontevraud",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_de_Fontevraud"
+    }
+   ],
+   "def": {
+    "it": "Ordine fondato nel 1101 da Roberto d’Arbrissel, con case di uomini e di donne sotto la badessa di Fontevraud.",
+    "en": "Order founded in 1101 by Robert of Arbrissel, with houses of men and women under the abbess of Fontevraud.",
+    "fr": "Ordre fondé en 1101 par Robert d’Arbrissel, avec des maisons d’hommes et de femmes sous l’abbesse de Fontevraud."
+   },
+   "nota": {
+    "it": "«Fontevristi» è la forma usata nelle note di CELLA, ripresa dal francese: non ho trovato una voce italiana dedicata.",
+    "en": "“Fontevristi” is the form used in CELLA’s Italian notes, taken from French: no dedicated Italian entry was found.",
+    "fr": "« Fontevristi » est la forme employée dans les notes italiennes de CELLA, reprise du français : aucune notice italienne propre n’a été trouvée."
+   }
+  },
+  {
+   "id": "tiron",
+   "sezione": "ordini",
+   "it": "ordine di Tiron",
+   "en": "Tironensian Order",
+   "fr": "ordre de Tiron",
+   "cottineau": "Bénédictins de Tiron",
+   "cerca": "(?<!-)tiron",
+   "wikidata": "Q33645010",
+   "incerti": [
+    "it"
+   ],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q33645010"
+    },
+    {
+     "t": "Wikipedia (en), Tironensian Order",
+     "u": "https://en.wikipedia.org/wiki/Tironensian_Order"
+    }
+   ],
+   "def": {
+    "it": "Benedettini dell’ordine nato dall’abbazia di Tiron, nel Perche, all’inizio del XII secolo.",
+    "en": "Benedictines of the order that arose from Tiron Abbey in the Perche in the early 12th century.",
+    "fr": "Bénédictins de l’ordre issu de l’abbaye de Tiron, dans le Perche, au début du XIIe siècle."
+   },
+   "nota": {
+    "it": "Non ho trovato una voce italiana dedicata: la forma italiana è una traduzione.",
+    "en": "No dedicated Italian entry was found: the Italian form is a translation.",
+    "fr": "Aucune notice italienne propre n’a été trouvée : la forme italienne est une traduction."
+   }
+  },
+  {
+   "id": "chalais",
+   "sezione": "ordini",
+   "it": "ordine di Chalais",
+   "en": "Order of Chalais",
+   "fr": "ordre de Chalais",
+   "cottineau": "Ordre de Chalais",
+   "cerca": "ordre de chalais",
+   "wikidata": "Q3355759",
+   "incerti": [
+    "en"
+   ],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q3355759"
+    },
+    {
+     "t": "Wikipedia (it), Ordine di Chalais",
+     "u": "https://it.wikipedia.org/wiki/Ordine_di_Chalais"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre monastique de Chalais",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_monastique_de_Chalais"
+    }
+   ],
+   "def": {
+    "it": "Ordine benedettino del Delfinato, nato nel XII secolo e assorbito dalla Grande Chartreuse nel 1303.",
+    "en": "Benedictine order of the Dauphiné, begun in the 12th century and absorbed by the Grande Chartreuse in 1303.",
+    "fr": "Ordre bénédictin du Dauphiné, né au XIIe siècle et absorbé par la Grande Chartreuse en 1303."
+   },
+   "nota": {
+    "it": "La forma inglese è una traduzione: non ho trovato una voce dedicata.",
+    "en": "The English form is a translation: no dedicated entry was found.",
+    "fr": "La forme anglaise est une traduction : aucune notice propre n’a été trouvée."
+   }
+  },
+  {
+   "id": "guglielmiti",
+   "sezione": "ordini",
+   "it": "guglielmiti",
+   "en": "Williamites",
+   "fr": "guillemites",
+   "cottineau": "Guillelmites",
+   "cerca": "guille?l?mites?",
+   "wikidata": "Q2004943",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q2004943"
+    },
+    {
+     "t": "Wikipedia (en), Hermits of Saint William",
+     "u": "https://en.wikipedia.org/wiki/Hermits_of_Saint_William"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre de Saint-Guillaume",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_de_Saint-Guillaume"
+    }
+   ],
+   "def": {
+    "it": "Eremiti dell’ordine nato attorno alla tomba di san Guglielmo di Malavalle, nel XII secolo.",
+    "en": "Hermits of the order that grew up in the 12th century around Saint William of Maleval.",
+    "fr": "Ermites de l’ordre né au XIIe siècle dans le sillage de saint Guillaume de Malavalle."
+   }
+  },
+  {
+   "id": "canonici-agostiniani",
+   "sezione": "ordini",
+   "it": "canonici regolari di sant’Agostino",
+   "en": "Augustinian canons",
+   "fr": "chanoines réguliers de saint Augustin",
+   "cottineau": "Augustins, Augustines",
+   "cerca": "augustins?|augustines?",
+   "wikidata": "Q1270388",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1270388"
+    },
+    {
+     "t": "Wikipedia (fr), Chanoines réguliers de Saint-Augustin",
+     "u": "https://fr.wikipedia.org/wiki/Chanoines_r%C3%A9guliers_de_Saint-Augustin"
+    }
+   ],
+   "def": {
+    "it": "Canonici e canonichesse che vivono secondo la regola di sant’Agostino.",
+    "en": "Canons and canonesses who live under the Rule of Saint Augustine.",
+    "fr": "Chanoines et chanoinesses qui vivent selon la règle de saint Augustin."
+   },
+   "nota": {
+    "it": "Nel Cottineau «Augustins» indica di solito questi canonici, ma può indicare anche gli eremitani di sant’Agostino, che sono frati (inglese «Augustinian friars»). Quando la voce non chiarisce, CELLA lo segnala in nota.",
+    "en": "In Cottineau “Augustins” usually means these canons, but it can also mean the Hermits of Saint Augustine, who are friars (“Augustinian friars”). Where the entry is unclear, CELLA says so in a note.",
+    "fr": "Chez Cottineau, « Augustins » désigne d’ordinaire ces chanoines, mais peut aussi désigner les ermites de saint Augustin, qui sont des frères mendiants. Quand la notice ne tranche pas, CELLA le signale en note."
+   }
+  },
+  {
+   "id": "premostratensi",
+   "sezione": "ordini",
+   "it": "premostratensi, norbertini",
+   "en": "Premonstratensians, Norbertines",
+   "fr": "prémontrés, norbertines",
+   "cottineau": "Prémontrés, Norbertines (le monache)",
+   "cerca": "prémontrés?|norbertine?s?",
+   "wikidata": "Q339332",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q339332"
+    },
+    {
+     "t": "Wikipedia (it), Canonici regolari premostratensi",
+     "u": "https://it.wikipedia.org/wiki/Canonici_regolari_premostratensi"
+    },
+    {
+     "t": "Wikipedia (en), Premonstratensians",
+     "u": "https://en.wikipedia.org/wiki/Premonstratensians"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre des chanoines réguliers de Prémontré",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_des_chanoines_r%C3%A9guliers_de_Pr%C3%A9montr%C3%A9"
+    }
+   ],
+   "def": {
+    "it": "Canonici regolari dell’ordine fondato da san Norberto a Prémontré nel XII secolo.",
+    "en": "Canons regular of the order founded by Saint Norbert at Prémontré in the 12th century.",
+    "fr": "Chanoines réguliers de l’ordre fondé par saint Norbert à Prémontré au XIIe siècle."
+   }
+  },
+  {
+   "id": "genovefani",
+   "sezione": "ordini",
+   "it": "canonici regolari di Santa Genoveffa",
+   "en": "Génovéfains",
+   "fr": "génovéfains",
+   "cottineau": "",
+   "cerca": "génovéfains?",
+   "wikidata": "Q1126032",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1126032"
+    },
+    {
+     "t": "Wikipedia (en), Congregation of France",
+     "u": "https://en.wikipedia.org/wiki/Congregation_of_France"
+    },
+    {
+     "t": "Wikipedia (fr), Congrégation de France",
+     "u": "https://fr.wikipedia.org/wiki/Congr%C3%A9gation_de_France"
+    }
+   ],
+   "def": {
+    "it": "Canonici regolari della Congregazione di Francia, guidata dall’abbazia di Sainte-Geneviève a Parigi.",
+    "en": "Canons regular of the Congregation of France, headed by the abbey of Sainte-Geneviève in Paris.",
+    "fr": "Chanoines réguliers de la Congrégation de France, dont l’abbaye mère était Sainte-Geneviève de Paris."
+   },
+   "nota": {
+    "it": "Nelle note di CELLA si trova anche «genovefani».",
+    "en": "CELLA’s Italian notes also use “genovefani”.",
+    "fr": "Les notes italiennes de CELLA emploient aussi « genovefani »."
+   }
+  },
+  {
+   "id": "vittorini",
+   "sezione": "ordini",
+   "it": "vittorini",
+   "en": "Victorines",
+   "fr": "victorins",
+   "cottineau": "",
+   "cerca": "victorins?|victorines?",
+   "wikidata": "Q1748506",
+   "incerti": [
+    "it"
+   ],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1748506"
+    },
+    {
+     "t": "Wikipedia (fr), Abbaye Saint-Victor de Paris",
+     "u": "https://fr.wikipedia.org/wiki/Abbaye_Saint-Victor_de_Paris"
+    }
+   ],
+   "def": {
+    "it": "Canonici regolari legati all’abbazia di Saint-Victor di Parigi.",
+    "en": "Canons regular linked to the abbey of Saint-Victor in Paris.",
+    "fr": "Chanoines réguliers liés à l’abbaye Saint-Victor de Paris."
+   },
+   "nota": {
+    "it": "Da non confondere con i benedettini di Saint-Victor di Marsiglia, che nel Cottineau compaiono spesso come «de St-Victor». «Vittorini» è la forma usata nelle note di CELLA.",
+    "en": "Not to be confused with the Benedictines of Saint-Victor in Marseille, often given by Cottineau as “de St-Victor”. “Vittorini” is the form used in CELLA’s Italian notes.",
+    "fr": "À ne pas confondre avec les bénédictins de Saint-Victor de Marseille, souvent cités par Cottineau comme « de St-Victor ». « Vittorini » est la forme des notes italiennes de CELLA."
+   }
+  },
+  {
+   "id": "antoniani",
+   "sezione": "ordini",
+   "it": "antoniani",
+   "en": "Antonines",
+   "fr": "antonins",
+   "cottineau": "",
+   "cerca": "antonins?|antonites?",
+   "wikidata": "Q606474",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q606474"
+    },
+    {
+     "t": "Wikipedia (en), Hospital Brothers of Saint Anthony",
+     "u": "https://en.wikipedia.org/wiki/Hospital_Brothers_of_Saint_Anthony"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre hospitalier de Saint-Antoine",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_hospitalier_de_Saint-Antoine"
+    }
+   ],
+   "def": {
+    "it": "Canonici ospedalieri di Sant’Antonio di Vienne, dediti alla cura dei malati di «fuoco di sant’Antonio».",
+    "en": "Hospital canons of Saint Anthony of Vienne, who cared for sufferers from “Saint Anthony’s fire”.",
+    "fr": "Chanoines hospitaliers de Saint-Antoine-en-Viennois, voués au soin des malades du « feu de saint Antoine »."
+   }
+  },
+  {
+   "id": "gilbertini",
+   "sezione": "ordini",
+   "it": "gilbertini",
+   "en": "Gilbertines",
+   "fr": "gilbertins",
+   "cottineau": "",
+   "cerca": "gilbertins?",
+   "wikidata": "Q770486",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q770486"
+    },
+    {
+     "t": "Wikipedia (it), Gilbertini",
+     "u": "https://it.wikipedia.org/wiki/Gilbertini"
+    },
+    {
+     "t": "Wikipedia (en), Gilbertine Order",
+     "u": "https://en.wikipedia.org/wiki/Gilbertine_Order"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre de Saint-Gilbert",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_de_Saint-Gilbert"
+    }
+   ],
+   "def": {
+    "it": "Ordine inglese fondato verso il 1130 da san Gilberto a Sempringham, con monache e canonici.",
+    "en": "English order founded about 1130 by Saint Gilbert at Sempringham, with nuns and canons.",
+    "fr": "Ordre anglais fondé vers 1130 par saint Gilbert à Sempringham, avec des moniales et des chanoines."
+   }
+  },
+  {
+   "id": "umiliati",
+   "sezione": "ordini",
+   "it": "umiliati",
+   "en": "Humiliati",
+   "fr": "humiliés",
+   "cottineau": "",
+   "cerca": "humiliée?s",
+   "wikidata": "Q1484704",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1484704"
+    },
+    {
+     "t": "Wikipedia (it), Umiliati",
+     "u": "https://it.wikipedia.org/wiki/Umiliati"
+    },
+    {
+     "t": "Wikipedia (en), Humiliati",
+     "u": "https://en.wikipedia.org/wiki/Humiliati"
+    },
+    {
+     "t": "Wikipedia (fr), Ordre des humiliés",
+     "u": "https://fr.wikipedia.org/wiki/Ordre_des_humili%C3%A9s"
+    }
+   ],
+   "def": {
+    "it": "Movimento religioso e poi ordine dell’Italia settentrionale, nato nel XII secolo; il ramo maschile fu soppresso nel 1571.",
+    "en": "Religious movement, later an order, of northern Italy, begun in the 12th century; the male branch was suppressed in 1571.",
+    "fr": "Mouvement religieux puis ordre d’Italie du Nord, né au XIIe siècle ; la branche masculine fut supprimée en 1571."
+   }
+  },
+  {
+   "id": "basiliani",
+   "sezione": "ordini",
+   "it": "basiliani",
+   "en": "Basilians",
+   "fr": "basiliens",
+   "cottineau": "",
+   "cerca": "basilien(?:ne)?s?",
+   "wikidata": "Q948392",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q948392"
+    },
+    {
+     "t": "Wikipedia (it), Monaci basiliani",
+     "u": "https://it.wikipedia.org/wiki/Monaci_basiliani"
+    },
+    {
+     "t": "Wikipedia (en), Basilian monks",
+     "u": "https://en.wikipedia.org/wiki/Basilian_monks"
+    },
+    {
+     "t": "Wikipedia (fr), Basiliens",
+     "u": "https://fr.wikipedia.org/wiki/Basiliens"
+    }
+   ],
+   "def": {
+    "it": "Monaci che si richiamano alla regola di san Basilio; nel Cottineau, i monaci greci, soprattutto dell’Italia meridionale.",
+    "en": "Monks who look to the Rule of Saint Basil; in Cottineau, Greek monks, mainly in southern Italy.",
+    "fr": "Moines se réclamant de la règle de saint Basile ; chez Cottineau, les moines grecs, surtout d’Italie du Sud."
+   },
+   "nota": {
+    "it": "L’etichetta è della Chiesa latina: i monaci greci medievali non formavano un ordine.",
+    "en": "The label comes from the Latin Church: medieval Greek monks did not form an order.",
+    "fr": "L’étiquette vient de l’Église latine : les moines grecs du Moyen Âge ne formaient pas un ordre."
+   }
+  },
+  {
+   "id": "clarisse",
+   "sezione": "ordini",
+   "it": "clarisse",
+   "en": "Poor Clares",
+   "fr": "clarisses",
+   "cottineau": "",
+   "cerca": "clarisses?",
+   "wikidata": "Q733658",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q733658"
+    },
+    {
+     "t": "Wikipedia (it), Monache clarisse",
+     "u": "https://it.wikipedia.org/wiki/Monache_clarisse"
+    }
+   ],
+   "def": {
+    "it": "Monache dell’ordine fondato da san Francesco e santa Chiara d’Assisi.",
+    "en": "Nuns of the order founded by Saint Francis and Saint Clare of Assisi.",
+    "fr": "Moniales de l’ordre fondé par saint François et sainte Claire d’Assise."
+   }
+  },
+  {
+   "id": "clarisse-urbaniste",
+   "sezione": "ordini",
+   "it": "clarisse urbaniste",
+   "en": "Urbanist Poor Clares",
+   "fr": "clarisses urbanistes",
+   "cottineau": "Urbanistes",
+   "cerca": "urbanistes?",
+   "wikidata": "Q2975645",
+   "incerti": [
+    "en"
+   ],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q2975645"
+    },
+    {
+     "t": "Wikipedia (it), Clarisse urbaniste",
+     "u": "https://it.wikipedia.org/wiki/Clarisse_urbaniste"
+    }
+   ],
+   "def": {
+    "it": "Clarisse che seguono la regola mitigata da papa Urbano IV nel 1263.",
+    "en": "Poor Clares who follow the rule as mitigated by Pope Urban IV in 1263.",
+    "fr": "Clarisses qui suivent la règle adoucie par le pape Urbain IV en 1263."
+   },
+   "nota": {
+    "it": "La forma inglese è una proposta: Wikidata dà una perifrasi.",
+    "en": "The English form is a proposal: Wikidata gives a paraphrase.",
+    "fr": "La forme anglaise est une proposition : Wikidata donne une périphrase."
+   }
+  },
+  {
+   "id": "congregazione",
+   "sezione": "ordini",
+   "it": "congregazione monastica",
+   "en": "monastic congregation",
+   "fr": "congrégation monastique",
+   "cottineau": "Congrégation, Congrég.",
+   "cerca": "congrégations?|congrég\\.",
+   "wikidata": "Q2993234",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q2993234"
+    },
+    {
+     "t": "Wikipedia (fr), Congrégation monastique",
+     "u": "https://fr.wikipedia.org/wiki/Congr%C3%A9gation_monastique"
+    }
+   ],
+   "def": {
+    "it": "Gruppo di monasteri autonomi della stessa famiglia, di solito sotto un superiore comune.",
+    "en": "Group of autonomous monasteries of the same family, usually under a common superior.",
+    "fr": "Groupe de monastères autonomes d’une même famille, généralement sous un même supérieur."
+   }
+  },
+  {
+   "id": "diocesi",
+   "sezione": "territorio",
+   "it": "diocesi",
+   "en": "diocese",
+   "fr": "diocèse",
+   "cottineau": "diocèse, dioc.",
+   "cerca": "diocèses?|dioc\\.",
+   "wikidata": "Q665487",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q665487"
+    },
+    {
+     "t": "Wikipedia (it), Diocesi",
+     "u": "https://it.wikipedia.org/wiki/Diocesi"
+    }
+   ],
+   "def": {
+    "it": "Territorio affidato a un vescovo.",
+    "en": "Territory entrusted to a bishop.",
+    "fr": "Territoire confié à un évêque."
+   },
+   "nota": {
+    "it": "La diocesi del Cottineau è spesso quella antica, oggi soppressa: le schede danno accanto quella attuale.",
+    "en": "Cottineau’s diocese is often the historical one, now suppressed: the records also give the present one.",
+    "fr": "Le diocèse de Cottineau est souvent l’ancien, aujourd’hui supprimé : les fiches indiquent aussi l’actuel."
+   }
+  },
+  {
+   "id": "arcidiaconato",
+   "sezione": "territorio",
+   "it": "arcidiaconato",
+   "en": "archdeaconry",
+   "fr": "archidiaconé",
+   "cottineau": "",
+   "cerca": "archidiaconés?",
+   "wikidata": "Q16331596",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q16331596"
+    },
+    {
+     "t": "Wikipedia (fr), Archidiaconé",
+     "u": "https://fr.wikipedia.org/wiki/Archidiacon%C3%A9"
+    },
+    {
+     "t": "Treccani, arcidiaconato",
+     "u": "https://www.treccani.it/vocabolario/arcidiaconato/"
+    }
+   ],
+   "def": {
+    "it": "Parte di una diocesi affidata a un arcidiacono.",
+    "en": "Division of a diocese entrusted to an archdeacon.",
+    "fr": "Partie d’un diocèse confiée à un archidiacre."
+   }
+  },
+  {
+   "id": "arcipretura",
+   "sezione": "territorio",
+   "it": "arcipretura",
+   "en": "archipresbyterate",
+   "fr": "archiprêtré",
+   "cottineau": "",
+   "cerca": "archiprêtrés?",
+   "wikidata": "Q30749622",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q30749622"
+    },
+    {
+     "t": "Wikipedia (fr), Archiprêtré",
+     "u": "https://fr.wikipedia.org/wiki/Archipr%C3%AAtr%C3%A9"
+    },
+    {
+     "t": "Catholic Encyclopedia, Archpriest",
+     "u": "https://www.catholic.com/encyclopedia/archpriest"
+    },
+    {
+     "t": "Treccani, arcipretura",
+     "u": "https://www.treccani.it/vocabolario/arcipretura/"
+    },
+    {
+     "t": "Codice di diritto canonico, can. 553",
+     "u": "https://www.vatican.va/archive/cod-iuris-canonici/ita/documents/cic_libroII_553-555_it.html"
+    },
+    {
+     "t": "Code de droit canonique, can. 553",
+     "u": "https://www.vatican.va/archive/cod-iuris-canonici/fra/documents/cic_libro2_cann553-555_fr.html"
+    }
+   ],
+   "def": {
+    "it": "Gruppo di parrocchie affidato a un arciprete.",
+    "en": "Group of parishes entrusted to an archpriest.",
+    "fr": "Groupe de paroisses confié à un archiprêtre."
+   },
+   "nota": {
+    "it": "Secondo le fonti la stessa circoscrizione si chiama «archiprêtré» o «doyenné»: in CELLA i due nomi restano distinti.",
+    "en": "The same kind of district is called “archiprêtré” or “doyenné” depending on the source: CELLA keeps the two names apart.",
+    "fr": "La même circonscription s’appelle « archiprêtré » ou « doyenné » selon les sources : CELLA garde les deux noms distincts."
+   }
+  },
+  {
+   "id": "decanato",
+   "sezione": "territorio",
+   "it": "decanato",
+   "en": "deanery (rural deanery)",
+   "fr": "doyenné",
+   "cottineau": "",
+   "cerca": "doyennés?",
+   "wikidata": "Q385337",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q385337"
+    },
+    {
+     "t": "Wikipedia (en), Deanery",
+     "u": "https://en.wikipedia.org/wiki/Deanery"
+    },
+    {
+     "t": "TLFi, doyenné",
+     "u": "https://www.cnrtl.fr/definition/doyenn%C3%A9"
+    },
+    {
+     "t": "Codice di diritto canonico, can. 553",
+     "u": "https://www.vatican.va/archive/cod-iuris-canonici/ita/documents/cic_libroII_553-555_it.html"
+    },
+    {
+     "t": "Code de droit canonique, can. 553",
+     "u": "https://www.vatican.va/archive/cod-iuris-canonici/fra/documents/cic_libro2_cann553-555_fr.html"
+    },
+    {
+     "t": "Dictionnaire historique de la Suisse, Décanat",
+     "u": "https://hls-dhs-dss.ch/fr/articles/011739"
+    }
+   ],
+   "def": {
+    "it": "Gruppo di parrocchie affidato a un decano.",
+    "en": "Group of parishes entrusted to a dean.",
+    "fr": "Groupe de paroisses confié à un doyen."
+   },
+   "nota": {
+    "it": "In italiano oggi l’ufficio corrispondente è di solito il vicariato foraneo.",
+    "en": "In Italian the corresponding office today is usually the “vicariato foraneo”.",
+    "fr": "En italien, l’office correspondant est aujourd’hui d’ordinaire le « vicariato foraneo »."
+   }
+  },
+  {
+   "id": "cura",
+   "sezione": "territorio",
+   "it": "cura (d’anime); parrocchia",
+   "en": "cure (of souls); parish",
+   "fr": "cure",
+   "cottineau": "",
+   "cerca": "(?<!-)cures?",
+   "wikidata": "Q1081988",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1081988"
+    },
+    {
+     "t": "Wikipedia (it), Cura pastorale",
+     "u": "https://it.wikipedia.org/wiki/Cura_pastorale"
+    },
+    {
+     "t": "Wikipedia (en), Pastoral care",
+     "u": "https://en.wikipedia.org/wiki/Pastoral_care"
+    },
+    {
+     "t": "Wikipedia (fr), Cure (religion)",
+     "u": "https://fr.wikipedia.org/wiki/Cure_(religion)"
+    },
+    {
+     "t": "Treccani, cura",
+     "u": "https://www.treccani.it/vocabolario/cura/"
+    }
+   ],
+   "def": {
+    "it": "Responsabilità spirituale di una parrocchia e, per estensione, la parrocchia stessa come beneficio.",
+    "en": "Spiritual charge of a parish and, by extension, the parish itself as a benefice.",
+    "fr": "Charge spirituelle d’une paroisse et, par extension, la paroisse elle-même comme bénéfice."
+   }
+  },
+  {
+   "id": "parrocchia",
+   "sezione": "territorio",
+   "it": "parrocchia",
+   "en": "parish",
+   "fr": "paroisse",
+   "cottineau": "",
+   "cerca": "paroisses?",
+   "wikidata": "Q102496",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q102496"
+    }
+   ],
+   "def": {
+    "it": "Comunità di fedeli con un proprio territorio, affidata a un parroco.",
+    "en": "Community of the faithful with its own territory, entrusted to a parish priest.",
+    "fr": "Communauté de fidèles dotée d’un territoire, confiée à un curé."
+   }
+  },
+  {
+   "id": "arrondissement",
+   "sezione": "territorio",
+   "it": "arrondissement",
+   "en": "arrondissement",
+   "fr": "arrondissement",
+   "cottineau": "arrond., arr.",
+   "cerca": "arrond\\.|arr\\.",
+   "wikidata": "Q194203",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q194203"
+    }
+   ],
+   "def": {
+    "it": "Suddivisione amministrativa di un dipartimento francese.",
+    "en": "Administrative subdivision of a French department.",
+    "fr": "Subdivision administrative d’un département français."
+   },
+   "nota": {
+    "it": "Non si traduce. Il Cottineau segue le circoscrizioni del suo tempo, che possono essere cambiate.",
+    "en": "Left untranslated. Cottineau follows the districts of his own time, which may have changed.",
+    "fr": "Cottineau suit les circonscriptions de son temps, qui ont pu changer."
+   }
+  },
+  {
+   "id": "cantone",
+   "sezione": "territorio",
+   "it": "cantone",
+   "en": "canton",
+   "fr": "canton",
+   "cottineau": "cant.",
+   "cerca": "cant\\.|canton",
+   "wikidata": "Q184188",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q184188"
+    },
+    {
+     "t": "Wikipedia (it), Cantoni della Francia",
+     "u": "https://it.wikipedia.org/wiki/Cantoni_della_Francia"
+    }
+   ],
+   "def": {
+    "it": "In Francia, suddivisione di un arrondissement. In Svizzera, uno Stato della Confederazione.",
+    "en": "In France, a subdivision of an arrondissement. In Switzerland, a member state of the Confederation.",
+    "fr": "En France, subdivision d’un arrondissement. En Suisse, État membre de la Confédération."
+   }
+  },
+  {
+   "id": "capoluogo",
+   "sezione": "territorio",
+   "it": "capoluogo",
+   "en": "chef-lieu; administrative centre",
+   "fr": "chef-lieu",
+   "cottineau": "ch.-l.",
+   "cerca": "ch\\.-l\\.",
+   "wikidata": "Q956214",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q956214"
+    }
+   ],
+   "def": {
+    "it": "Località sede dell’amministrazione di un cantone, di un arrondissement o di un dipartimento.",
+    "en": "Town that is the seat of administration of a canton, arrondissement or department.",
+    "fr": "Localité où siège l’administration d’un canton, d’un arrondissement ou d’un département."
+   }
+  },
+  {
+   "id": "bolla",
+   "sezione": "documenti",
+   "it": "bolla pontificia",
+   "en": "papal bull",
+   "fr": "bulle pontificale",
+   "cottineau": "bulle",
+   "cerca": "bulles?",
+   "wikidata": "Q189867",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q189867"
+    },
+    {
+     "t": "Wikipedia (it), Bolla pontificia",
+     "u": "https://it.wikipedia.org/wiki/Bolla_pontificia"
+    },
+    {
+     "t": "Wikipedia (en), Papal bull",
+     "u": "https://en.wikipedia.org/wiki/Papal_bull"
+    },
+    {
+     "t": "Wikipedia (fr), Bulle pontificale",
+     "u": "https://fr.wikipedia.org/wiki/Bulle_pontificale"
+    }
+   ],
+   "def": {
+    "it": "Documento solenne del papa, dal nome del sigillo che lo autentica.",
+    "en": "Solemn document of the pope, named after the seal that authenticates it.",
+    "fr": "Document solennel du pape, du nom du sceau qui l’authentifie."
+   }
+  },
+  {
+   "id": "carta",
+   "sezione": "documenti",
+   "it": "carta",
+   "en": "charter",
+   "fr": "charte",
+   "cottineau": "",
+   "cerca": "chartes?",
+   "wikidata": "Q727002",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q727002"
+    },
+    {
+     "t": "Wikipedia (en), Charter",
+     "u": "https://en.wikipedia.org/wiki/Charter"
+    },
+    {
+     "t": "Wikipedia (fr), Charte",
+     "u": "https://fr.wikipedia.org/wiki/Charte"
+    }
+   ],
+   "def": {
+    "it": "Documento che attesta un atto giuridico, per esempio una donazione.",
+    "en": "Document recording a legal act, such as a donation.",
+    "fr": "Document qui atteste un acte juridique, par exemple une donation."
+   }
+  },
+  {
+   "id": "diploma",
+   "sezione": "documenti",
+   "it": "diploma",
+   "en": "diploma",
+   "fr": "diplôme",
+   "cottineau": "",
+   "cerca": "diplômes?",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Treccani, diploma",
+     "u": "https://www.treccani.it/vocabolario/diploma/"
+    },
+    {
+     "t": "TLFi, diplôme",
+     "u": "https://www.cnrtl.fr/definition/dipl%C3%B4me"
+    }
+   ],
+   "def": {
+    "it": "Documento solenne di un sovrano o di un’altra autorità che stabilisce un diritto o un privilegio.",
+    "en": "Solemn document of a sovereign or other authority establishing a right or privilege.",
+    "fr": "Acte solennel d’un souverain ou d’une autre autorité établissant un droit ou un privilège."
+   }
+  },
+  {
+   "id": "privilegio",
+   "sezione": "documenti",
+   "it": "privilegio",
+   "en": "privilege",
+   "fr": "privilège",
+   "cottineau": "",
+   "cerca": "privilèges?",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Treccani, privilegio",
+     "u": "https://www.treccani.it/vocabolario/privilegio/"
+    }
+   ],
+   "def": {
+    "it": "Documento del papa, dell’imperatore o di un re che concede un favore o un diritto particolare.",
+    "en": "Document of a pope, emperor or king granting a special favour or right.",
+    "fr": "Acte d’un pape, d’un empereur ou d’un roi accordant une faveur ou un droit particulier."
+   }
+  },
+  {
+   "id": "cartulario",
+   "sezione": "documenti",
+   "it": "cartulario",
+   "en": "cartulary",
+   "fr": "cartulaire",
+   "cottineau": "Cart., Cartul.",
+   "cerca": "@cartul",
+   "wikidata": "Q1784036",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q1784036"
+    },
+    {
+     "t": "Wikipedia (it), Cartulario (registro)",
+     "u": "https://it.wikipedia.org/wiki/Cartulario_(registro)"
+    },
+    {
+     "t": "Wikipedia (en), Cartulary",
+     "u": "https://en.wikipedia.org/wiki/Cartulary"
+    },
+    {
+     "t": "Wikipedia (fr), Cartulaire",
+     "u": "https://fr.wikipedia.org/wiki/Cartulaire"
+    }
+   ],
+   "def": {
+    "it": "Raccolta di copie dei documenti di un monastero o di un’altra istituzione.",
+    "en": "Collection of copies of the documents of a monastery or other institution.",
+    "fr": "Recueil de copies des documents d’un monastère ou d’une autre institution."
+   }
+  },
+  {
+   "id": "obituario",
+   "sezione": "documenti",
+   "it": "obituario, necrologio",
+   "en": "obituary, necrology",
+   "fr": "obituaire, nécrologe",
+   "cottineau": "",
+   "cerca": "@obituaire|nécrologe",
+   "wikidata": "Q3348095",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Wikidata",
+     "u": "https://www.wikidata.org/wiki/Q3348095"
+    },
+    {
+     "t": "Wikipedia (it), Obituario",
+     "u": "https://it.wikipedia.org/wiki/Obituario"
+    },
+    {
+     "t": "Wikipedia (en), Anniversary book",
+     "u": "https://en.wikipedia.org/wiki/Anniversary_book"
+    },
+    {
+     "t": "Wikipedia (fr), Obituaire",
+     "u": "https://fr.wikipedia.org/wiki/Obituaire"
+    }
+   ],
+   "def": {
+    "it": "Registro dei morti da ricordare nella preghiera, ordinato per data.",
+    "en": "Register of the dead to be remembered in prayer, arranged by date.",
+    "fr": "Registre des défunts à commémorer dans la prière, classé par date."
+   },
+   "nota": {
+    "it": "In inglese «obituary» indica oggi soprattutto l’articolo di giornale: negli studi si trova anche «anniversary book».",
+    "en": "In everyday English “obituary” is now mainly a newspaper notice; “anniversary book” is also used in scholarship.",
+    "fr": "Dans l’anglais courant, « obituary » désigne surtout l’article de presse ; on trouve aussi « anniversary book »."
+   }
+  },
+  {
+   "id": "pouille",
+   "sezione": "documenti",
+   "it": "pouillé (registro dei benefici)",
+   "en": "pouillé (register of benefices)",
+   "fr": "pouillé",
+   "cottineau": "Pouillé",
+   "cerca": "@pouillé",
+   "wikidata": "",
+   "incerti": [],
+   "fonti": [
+    {
+     "t": "Dictionnaire de l’Académie, 1718, pouillé",
+     "u": "https://dictionnaire-academie.fr/article/A2P1208"
+    },
+    {
+     "t": "Wikipedia (en), Pouillé (ecclesiastical register)",
+     "u": "https://en.wikipedia.org/wiki/Pouill%C3%A9_(ecclesiastical_register)"
+    }
+   ],
+   "def": {
+    "it": "Elenco di tutti i benefici ecclesiastici di una diocesi o di un territorio.",
+    "en": "List of all the Church benefices in a diocese or territory.",
+    "fr": "État de tous les bénéfices ecclésiastiques d’un diocèse ou d’un territoire."
+   },
+   "nota": {
+    "it": "In italiano e in inglese si mantiene la parola francese.",
+    "en": "Italian and English keep the French word.",
+    "fr": "L’italien et l’anglais gardent le mot français."
+   }
+  }
+ ]
+}
