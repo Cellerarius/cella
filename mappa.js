@@ -1,3 +1,4 @@
+const RADICE=document.currentScript.src.replace(/[^/]*$/,"");
 // Nomi delle città per la base di riserva: prima le più popolose, dove c'è posto e lontano dai punti dei monasteri.
 // Una grande città che non trova spazio libero sta sopra i punti, che restano cliccabili.
 // Se la pagina ha una funzione puntiMappa(), restituisce i punti da non coprire.
@@ -29,4 +30,4 @@ function sfondo(map,radice){
 }
 const mini=document.getElementById("mini");
 if(mini){const c=[+mini.dataset.lat,+mini.dataset.lon];window.puntiMappa=()=>[{lat:c[0],lon:c[1]}];const a=mini.dataset.appr==="1",m=L.map(mini,{scrollWheelZoom:false}).setView(c,a?10:13);
-  if(location.protocol==="file:")m.setZoom(8);sfondo(m,"../");L.circleMarker(c,{radius:10,color:"#fff",weight:3,fillColor:mini.dataset.col,fillOpacity:a?.6:1}).addTo(m)}
+  if(location.protocol==="file:")m.setZoom(8);sfondo(m,RADICE);L.circleMarker(c,{radius:10,color:"#fff",weight:3,fillColor:mini.dataset.col,fillOpacity:a?.6:1}).addTo(m)}
