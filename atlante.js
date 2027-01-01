@@ -2,8 +2,8 @@
 const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
 const V=x=>(window.VALORI||{})[x]||x,X=(...k)=>window.VALORI?" "+norm(k.map(V).join(" ")):"";
 const {ordini,paesi,tipi,schede,comu,edif}=ATLANTE;
-const S=schede.map(([id,voce,latino,luogo,p,t,o,lat,lon,appr,fond,ded,dioc,cm,ed,lett,vedi])=>({cm,ed,lett,vedi,id,voce,luogo,p,t,o,lat,lon,appr,fond,k:norm([voce,latino,luogo,paesi[p],tipi[t],ded,dioc,vedi].join(" ")),x:X(paesi[p]||"",tipi[t]||"",(ordini[o]||[""])[0])})).map(m=>(m.k+=m.x,m));
-const url=m=>m.lett?"indice/"+m.lett+".html#v"+m.id:"schede/"+m.id+".html",sotto=m=>m.lett?tl("vedi")+" "+(m.vedi||"?"):[m.luogo!==m.voce&&m.luogo,V(tipi[m.t]),V(m.fond),m.lat===null&&tl("senza posizione")].filter(Boolean).join(", ");
+const S=schede.map(([id,voce,latino,luogo,p,t,o,lat,lon,appr,fond,ded,dioc,cm,ed,lett,vedi])=>({cm,ed,lett,vedi,id,voce,luogo,p,t,o,lat,lon,appr,fond,k:norm([voce,latino,luogo,paesi[p],tipi[t],ded,dioc,vedi].join(" ")),x:X(paesi[p]||"",tipi[t]||"",(ordini[o]||[""])[0],dioc||"")})).map(m=>(m.k+=m.x,m));
+const url=m=>m.lett?"indice/"+m.lett+".html#v"+m.id:"schede/"+m.id+".html",sotto=m=>m.lett?tl("vedi")+" "+(m.vedi||"?"):[m.luogo!==m.voce&&V(m.luogo),V(tipi[m.t]),V(m.fond),m.lat===null&&tl("senza posizione")].filter(Boolean).join(", ");
 const par=new URLSearchParams(location.search);
 const conta=(k,n)=>{const c=Array(n).fill(0);S.forEach(m=>c[m[k]]++);return c};
 const co=conta("o",ordini.length),cp=conta("p",paesi.length);
